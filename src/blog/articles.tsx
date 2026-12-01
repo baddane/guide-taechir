@@ -6706,6 +6706,204 @@ function Article44Content() {
   );
 }
 
+/* ─── Article 45 ────────────────────────────────────────────────────────── */
+
+function Article45Content() {
+  return (
+    <>
+      <Lead>
+        « On régularisera plus tard. » C'est souvent ainsi que commence l'emploi d'un salarié étranger
+        sans contrat visé : un profil trouvé, un démarrage urgent, une plateforme TAECHIR qui tarde.
+        L'amende prévue par le Code du travail paraît modeste, mais elle n'est que la partie visible
+        du risque. Contrat sans existence juridique, salarié en séjour irrégulier, litige prud'homal
+        difficile à défendre : voici ce que l'employeur s'expose réellement à payer, et comment sortir
+        proprement d'une situation irrégulière.
+      </Lead>
+
+      <H2>La règle : pas de travail avant le visa</H2>
+      <P>
+        L'article 516 du Code du travail impose à tout employeur qui recrute un salarié étranger
+        d'obtenir une autorisation du ministère chargé du travail, accordée <strong>sous forme de visa
+        apposé sur le contrat</strong>. Le même article précise que « la date du visa est la date à
+        laquelle le contrat de travail prend effet », que toute modification du contrat est soumise au
+        même visa et que l'autorisation peut être retirée à tout moment.
+      </P>
+      <P>
+        Conséquence directe : il n'existe pas de période de travail « en attendant le visa ». Les
+        jours travaillés entre l'arrivée du salarié et la date du visa sont des jours de travail
+        irrégulier, même si le dossier est déposé et même si la demande finit par être acceptée.
+      </P>
+      <Warning>
+        Le visa ne rétroagit pas. Un contrat visé le 15 mars ne couvre pas un salarié qui travaille
+        depuis le 1er février : les six semaines intermédiaires restent hors cadre légal.
+      </Warning>
+
+      <H2>Les sanctions pénales contre l'employeur</H2>
+      <P>
+        L'article 521 du Code du travail punit d'une <strong>amende de 2 000 à 5 000 dirhams</strong>
+        {' '}tout employeur qui se trouve dans l'une de ces situations :
+      </P>
+      <Table
+        rows={[
+          ['Infraction', 'Texte visé', 'Exemple concret'],
+          ['Absence d\'autorisation, ou emploi d\'un étranger qui n\'en a pas', 'Art. 516', 'Salarié en poste avant le visa, ou après l\'expiration du contrat visé'],
+          ['Contrat non conforme au modèle officiel', 'Art. 517', 'Contrat « maison » au lieu du modèle réglementaire généré par TAECHIR'],
+          ['Absence de clause de frais de retour', 'Art. 518', 'Contrat qui ne prévoit pas le rapatriement en cas de refus'],
+          ['Cautionnement de marché public', 'Art. 519', 'Entreprise adjudicataire qui ne justifie pas le paiement des frais de retour'],
+        ]}
+      />
+      <P>
+        Selon la lecture retenue par la pratique, l'amende s'applique <strong>par contrat non
+        visé</strong> : une entreprise qui emploie cinq étrangers sans autorisation s'expose donc à
+        cinq amendes. Elle vise l'employeur, et une clause du contrat qui ferait supporter le risque
+        au salarié n'a aucune valeur.
+      </P>
+      <Info>
+        Le non-respect du modèle de contrat est une infraction autonome : un dossier qui a bien obtenu
+        un visa mais dont le contrat signé diffère de la version visée (salaire, poste, durée) peut
+        aussi être sanctionné. D'où l'importance de faire viser chaque modification, comme expliqué
+        dans{' '}
+        <Link to="/blog/avenant-contrat-salarie-etranger-maroc-changement-poste-salaire" className="text-indigo-600 hover:underline">notre article sur l'avenant au contrat d'un salarié étranger</Link>.
+      </Info>
+
+      <H2>Le vrai risque : un contrat sans existence juridique</H2>
+      <P>
+        Le montant de l'amende n'est pas dissuasif pour une entreprise. Le risque le plus coûteux est
+        ailleurs. La Cour suprême (aujourd'hui Cour de cassation) a jugé, dans un arrêt de la chambre
+        sociale du 23 septembre 2009 (dossier n° 1256/5/1/2008), que le visa est une <strong>condition
+        d'existence</strong> du contrat de travail de l'étranger. Le formalisme est d'ordre public :
+        sans visa, la relation de travail est fragile pour les deux parties.
+      </P>
+      <H3>Pour l'employeur</H3>
+      <ul className="list-disc pl-6 mb-6 text-slate-700 space-y-2">
+        <li>Il ne peut pas s'appuyer sereinement sur les clauses du contrat (période d'essai, durée, non-concurrence) face à un juge.</li>
+        <li>Il reste exposé aux demandes du salarié pour le travail effectivement accompli : salaires, heures supplémentaires, congés et, le cas échéant, dommages-intérêts.</li>
+        <li>Il ne peut pas déclarer normalement le salarié à la CNSS sans les pièces du séjour, ce qui crée un second foyer d'irrégularité.</li>
+      </ul>
+      <H3>Pour le salarié</H3>
+      <ul className="list-disc pl-6 mb-6 text-slate-700 space-y-2">
+        <li>Il ne peut pas obtenir ni renouveler une carte de séjour portant la mention « salarié » sans contrat visé.</li>
+        <li>Au-delà de 90 jours sans carte d'immatriculation, il est en infraction à la loi n° 02-03 (art. 43) : amende de 5 000 à 30 000 dirhams et/ou emprisonnement d'un mois à un an.</li>
+        <li>S'il est resté après l'expiration de son visa d'entrée, l'article 42 prévoit une amende de 2 000 à 20 000 dirhams et/ou un à six mois d'emprisonnement, peines doublées en cas de récidive.</li>
+      </ul>
+      <Warning>
+        Un salarié en séjour irrégulier peut être reconduit à la frontière, et une irrégularité passée
+        pèse sur ses demandes futures de visa ou de titre. C'est un risque humain réel, que l'employeur
+        fait courir à son salarié en le faisant travailler avant le visa.
+      </Warning>
+
+      <ChecklistBox />
+
+      <H2>Les situations irrégulières les plus fréquentes</H2>
+      <Table
+        rows={[
+          ['Situation', 'Pourquoi c\'est irrégulier', 'Ce qu\'il faut faire'],
+          ['Démarrage pendant l\'instruction TAECHIR', 'Le contrat ne prend effet qu\'à la date du visa', 'Différer l\'arrivée ou la prise de poste'],
+          ['Contrat visé expiré, renouvellement non demandé', 'L\'autorisation a pris fin', 'Déposer le renouvellement avant l\'échéance'],
+          ['Changement de poste ou de salaire sans avenant visé', 'Toute modification est soumise au visa (art. 516)', 'Faire viser l\'avenant'],
+          ['Salarié recruté chez un ancien employeur', 'Le visa est attaché à un employeur donné', 'Nouveau contrat et nouveau visa'],
+          ['« Stagiaire » ou « consultant » occupant un vrai poste', 'Requalification possible en contrat de travail', 'Choisir le bon statut dès le départ'],
+          ['Touriste ou e-Visa qui « dépanne »', 'Un visa de court séjour n\'autorise pas à travailler', 'Visa adapté + contrat visé'],
+        ]}
+      />
+      <P>
+        Le changement d'employeur est un piège classique : un salarié étranger qui dispose déjà d'une
+        carte de séjour pense pouvoir signer ailleurs du jour au lendemain. Ce n'est pas le cas, comme
+        le détaille{' '}
+        <Link to="/blog/changer-employeur-contrat-taechir-maroc" className="text-indigo-600 hover:underline">notre guide pour changer d'employeur avec un contrat TAECHIR</Link>.
+        Pour les missions de quelques semaines, voir aussi{' '}
+        <Link to="/blog/technicien-etranger-mission-courte-maroc-visa-taechir" className="text-indigo-600 hover:underline">le cas du technicien en mission courte</Link>.
+      </P>
+
+      <H2>Comment l'irrégularité est découverte</H2>
+      <P>
+        Il n'y a pas de grande campagne médiatisée de contrôle, mais plusieurs portes d'entrée :
+      </P>
+      <ul className="list-disc pl-6 mb-6 text-slate-700 space-y-2">
+        <li><strong>L'inspection du travail</strong>, lors d'un contrôle de routine ou après une plainte, demande le contrat visé de chaque salarié étranger figurant au registre du personnel.</li>
+        <li><strong>La DGSN</strong>, au moment de la demande ou du renouvellement de la carte de séjour, constate l'absence de contrat visé ou un décalage de dates.</li>
+        <li><strong>La CNSS</strong>, lors de l'immatriculation, demande la carte de séjour du salarié.</li>
+        <li><strong>Le salarié lui-même</strong>, en cas de conflit : une rupture mal gérée débouche souvent sur une saisine du tribunal où l'absence de visa devient un argument.</li>
+      </ul>
+      <P>
+        Pour anticiper un contrôle, le dossier du personnel doit contenir pour chaque étranger le
+        contrat visé, ses avenants et la carte de séjour en cours de validité. La liste complète est
+        dans{' '}
+        <Link to="/blog/dossier-personnel-salarie-etranger-controle-inspection-travail-maroc" className="text-indigo-600 hover:underline">notre article sur le dossier du personnel et l'inspection du travail</Link>.
+      </P>
+
+      <H2>Régulariser une situation : la marche à suivre</H2>
+      <P>
+        Il n'existe pas de procédure de « régularisation » distincte : on reprend la procédure normale,
+        en commençant par cesser l'irrégularité.
+      </P>
+      <ul className="list-disc pl-6 mb-6 text-slate-700 space-y-2">
+        <li><strong>Suspendre l'activité du salarié</strong> jusqu'à l'obtention du visa, ou au minimum ne pas étendre ses fonctions.</li>
+        <li><strong>Payer intégralement le travail déjà accompli</strong> : ne pas le faire aggrave le contentieux potentiel sans rien régler.</li>
+        <li><strong>Vérifier la situation de séjour</strong> du salarié : visa d'entrée encore valable, délai de 90 jours, récépissé en cours.</li>
+        <li><strong>Obtenir l'attestation ANAPEC</strong> ou vérifier une dispense (convention bilatérale, profil rare, conjoint de Marocain…). Voir{' '}
+          <Link to="/blog/dispense-anapec-categories-exemptees-maroc" className="text-indigo-600 hover:underline">les catégories dispensées</Link>.
+        </li>
+        <li><strong>Déposer le contrat au modèle officiel</strong> sur TAECHIR, avec une date de début réaliste, postérieure au dépôt.</li>
+        <li><strong>Après le visa</strong> : immatriculation CNSS, puis carte de séjour auprès de la DGSN.</li>
+      </ul>
+      <Tip>
+        N'antidatez jamais un contrat pour « couvrir » la période passée : la date d'effet est celle du
+        visa, quoi qu'indique le document, et une incohérence de dates entre le contrat, la CNSS et la
+        DGSN est précisément ce qui attire l'attention lors d'un renouvellement.
+      </Tip>
+      <P>
+        Si la demande est refusée, l'employeur doit prendre en charge les frais de retour du salarié
+        (art. 518) ; les recours possibles sont présentés dans{' '}
+        <Link to="/blog/refus-visa-taechir-recours-maroc" className="text-indigo-600 hover:underline">notre article sur le refus de visa TAECHIR</Link>.
+      </P>
+
+      <H2>Le calcul qui devrait suffire à convaincre</H2>
+      <P>
+        Face à 2 000 à 5 000 DH d'amende par contrat, la tentation est de considérer l'irrégularité
+        comme un coût acceptable. C'est un mauvais calcul : il faut y ajouter le risque d'un salarié
+        qui ne pourra pas renouveler son titre de séjour (et devra peut-être quitter le Maroc du jour au
+        lendemain), un contentieux prud'homal où l'employeur part avec un handicap, et la nécessité de
+        tout recommencer ensuite. Le coût d'un dossier conforme, détaillé dans{' '}
+        <Link to="/blog/cout-total-recrutement-etranger-maroc-2026" className="text-indigo-600 hover:underline">notre budget du recrutement d'un étranger</Link>,
+        reste presque toujours inférieur.
+      </P>
+
+      <Info>
+        Cet article est informatif et ne remplace pas un conseil juridique. Les montants cités sont
+        ceux des textes en vigueur ; l'appréciation des faits relève des tribunaux. Sources : Code du
+        travail (loi n° 65-99), art. 516 à 521 ; loi n° 02-03 relative à l'entrée et au séjour des
+        étrangers au Royaume du Maroc, art. 42, 43 et 49 ; Cour suprême, chambre sociale, 23 septembre
+        2009, dossier n° 1256/5/1/2008 ; CMS Bureau Francis Lefebvre Maroc, « Les règles régissant
+        l'emploi des salariés étrangers au Maroc » (2015).
+      </Info>
+
+      <Divider />
+
+      <LeadBox
+        title="Un salarié étranger travaille déjà sans contrat visé ?"
+        cta="Être mis en relation avec un cabinet"
+      >
+        <p>
+          Un cabinet partenaire évalue la situation de séjour de votre salarié, prépare le dossier
+          ANAPEC et TAECHIR et vous indique comment limiter l'exposition pendant l'instruction. La mise
+          en relation est gratuite et sans engagement.
+        </p>
+      </LeadBox>
+
+      <FAQ
+        items={[
+          { q: 'Quelle amende pour un salarié étranger sans contrat visé au Maroc ?', a: 'L\'article 521 du Code du travail prévoit une amende de 2 000 à 5 000 dirhams pour l\'employeur, appliquée en pratique par contrat non visé. Elle sanctionne aussi l\'emploi avec un contrat non conforme au modèle officiel ou sans clause de frais de retour.' },
+          { q: 'Un salarié étranger peut-il commencer à travailler pendant l\'instruction du dossier TAECHIR ?', a: 'Non. Selon l\'article 516, le contrat prend effet à la date du visa. Toute période travaillée avant cette date est irrégulière, même si le visa est finalement accordé.' },
+          { q: 'Le salarié étranger risque-t-il quelque chose ?', a: 'Pas l\'amende du Code du travail, qui vise l\'employeur. Mais sans contrat visé, il ne peut pas obtenir de carte de séjour « salarié » et peut se retrouver en séjour irrégulier, puni par la loi 02-03 d\'amendes pouvant atteindre 30 000 dirhams et d\'emprisonnement.' },
+          { q: 'Peut-on régulariser en antidatant le contrat ?', a: 'Non. La date d\'effet est celle du visa, quelle que soit la date inscrite sur le contrat. La seule voie est de reprendre la procédure normale avec une date de début postérieure au dépôt.' },
+          { q: 'Un contrat de travail non visé est-il valable ?', a: 'La jurisprudence de la Cour suprême (2009) considère le visa comme une condition d\'existence du contrat de travail de l\'étranger. Le travail effectivement accompli doit néanmoins être payé.' },
+        ]}
+      />
+    </>
+  );
+}
+
 export const articles: Article[] = [
   {
     slug: 'guide-recruter-salarie-etranger-maroc-2026',
@@ -7146,6 +7344,16 @@ export const articles: Article[] = [
     category: 'Procédure',
     excerpt: 'Un accord franco-marocain de 2001 permet d\'embaucher un jeune Français sans attestation ANAPEC. Âge, durée, notification ANAPEC, contrat visé, regroupement familial : ce que l\'employeur doit savoir.',
     Content: Article44Content,
+  },
+  {
+    slug: 'salarie-etranger-sans-contrat-vise-maroc-sanctions-regularisation',
+    title: 'Salarié étranger sans contrat visé au Maroc : sanctions, risques et régularisation',
+    description: 'Faire travailler un étranger avant le visa TAECHIR : amende de l\'article 521, contrat sans existence juridique, séjour irrégulier du salarié. Les risques réels et la marche à suivre pour régulariser.',
+    date: '1er décembre 2026',
+    readTime: 7,
+    category: 'Obligations',
+    excerpt: 'L\'amende de 2 000 à 5 000 DH par contrat n\'est que la partie visible : sans visa, le contrat n\'a pas d\'existence juridique et le salarié ne peut pas obtenir sa carte de séjour. Ce que risque l\'employeur et comment régulariser.',
+    Content: Article45Content,
   },
 ];
 
