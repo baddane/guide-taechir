@@ -6904,6 +6904,195 @@ function Article45Content() {
   );
 }
 
+/* ─── Article 46 ────────────────────────────────────────────────────────── */
+
+function Article46Content() {
+  return (
+    <>
+      <Lead>
+        Il a fait son stage de fin d'études chez vous, il connaît vos outils, vos clients et votre
+        équipe : embaucher un étudiant étranger qui vient d'obtenir son diplôme au Maroc paraît être
+        le recrutement le plus simple qui soit. Juridiquement, ce n'en est pas un. Sa carte de séjour
+        « étudiant » ne l'autorise pas à travailler, elle ne se transforme pas toute seule en carte
+        « salarié », et le diplôme marocain ne dispense pas de l'attestation ANAPEC. Voici comment
+        organiser le passage des études à l'emploi sans période irrégulière.
+      </Lead>
+
+      <H2>Ce que permet (et ne permet pas) la carte « étudiant »</H2>
+      <P>
+        La loi n° 02-03 relative à l'entrée et au séjour des étrangers distingue les titres de séjour
+        selon leur motif. La carte d'immatriculation portant la mention « étudiant » est délivrée pour
+        suivre des études ; elle est renouvelée chaque année sur présentation de l'attestation
+        d'inscription et ne vaut pas autorisation de travail.
+      </P>
+      <P>
+        Les textes ne prévoient aucun régime de travail spécifique pour les étudiants étrangers : ni
+        quota d'heures, ni job étudiant autorisé de plein droit. C'est donc le droit commun qui
+        s'applique. Comme le rappelle le guide juridique du GADEM, un étudiant qui veut travailler,
+        même à temps partiel, relève de la même procédure que n'importe quel salarié étranger :
+        attestation ANAPEC (sauf dispense) puis contrat visé par le ministère du Travail. À défaut,
+        l'employeur s'expose à l'amende de l'article 521 du Code du travail.
+      </P>
+      <Warning>
+        Le cas classique : l'étudiant embauché « en attendant » dans un centre d'appels ou une
+        agence, payé sans contrat visé. Pour l'employeur, c'est exactement la situation décrite dans{' '}
+        <Link to="/blog/salarie-etranger-sans-contrat-vise-maroc-sanctions-regularisation" className="text-indigo-600 hover:underline">notre article sur le salarié étranger sans contrat visé</Link>{' '}
+        : amende de 2 000 à 5 000 DH par contrat et contrat fragile devant le juge.
+      </Warning>
+
+      <H2>Le stage : un cadre différent, à condition qu'il reste un stage</H2>
+      <P>
+        Le stage intégré au cursus n'est pas un contrat de travail. Il repose sur une convention
+        signée entre l'établissement, l'organisme d'accueil et l'étudiant, avec une assurance
+        adaptée, des objectifs pédagogiques et une durée limitée. L'étudiant reste sous sa carte
+        « étudiant », et la gratification éventuelle n'est pas un salaire.
+      </P>
+      <P>
+        La limite est la réalité des missions. Un « stagiaire » qui occupe un poste productif, à
+        temps plein, sans encadrement pédagogique, ou dont le stage se prolonge après la fin de la
+        scolarité, peut être requalifié en salarié : on retombe alors dans l'emploi d'un étranger
+        sans autorisation. Le stage doit s'arrêter à la date prévue par la convention, et le contrat
+        de travail ne commencer qu'à la date du visa.
+      </P>
+      <Table
+        rows={[
+          ['Situation', 'Cadre applicable', 'Ce que doit faire l\'employeur'],
+          ['Stage de fin d\'études prévu au cursus', 'Convention de stage tripartite', 'Respecter la durée et le contenu pédagogique'],
+          ['Job à temps partiel pendant les études', 'Droit commun des salariés étrangers', 'ANAPEC (ou dispense) + contrat visé avant tout travail'],
+          ['Embauche après le diplôme', 'Droit commun des salariés étrangers', 'ANAPEC (ou dispense) + contrat visé + changement de carte'],
+          ['Stage prolongé « en attendant le visa »', 'Aucun : risque de requalification', 'Arrêter le stage à la date de la convention'],
+        ]}
+      />
+
+      <H2>Le diplôme marocain ne dispense pas de l'ANAPEC</H2>
+      <P>
+        C'est l'idée reçue la plus répandue. Avoir étudié dans une école ou une université marocaine
+        ne figure pas parmi les catégories dispensées de l'attestation d'activité ANAPEC. Dans le
+        cadre « normal » de TAECHIR, l'employeur doit donc publier l'offre et obtenir l'attestation
+        certifiant l'absence de candidat national, avec ses frais (5 000 DH HT pour un candidat) et
+        son délai (20 jours au plus pour un dossier complet). Le détail figure dans{' '}
+        <Link to="/blog/attestation-anapec-frais-delais-procedure" className="text-indigo-600 hover:underline">notre article sur l'attestation ANAPEC</Link>.
+      </P>
+      <P>
+        Le diplôme marocain a toutefois deux avantages concrets. Il évite les démarches de
+        légalisation ou d'apostille d'un diplôme étranger et, en général, la question de
+        l'équivalence (voir{' '}
+        <Link to="/blog/equivalence-diplomes-etrangers-maroc" className="text-indigo-600 hover:underline">notre guide sur l'équivalence des diplômes</Link>).
+        Et si le poste relève d'un métier listé comme rare, la procédure accélérée de 48 heures
+        peut s'appliquer : voir{' '}
+        <Link to="/blog/profils-rares-listes-a1-a2-anapec-maroc" className="text-indigo-600 hover:underline">les listes A1 et A2</Link>.
+      </P>
+
+      <H3>Les dispenses à vérifier pour un jeune diplômé</H3>
+      <P>
+        Certaines situations personnelles de l'étudiant peuvent en revanche ouvrir une catégorie
+        dispensée, sur justificatifs :
+      </P>
+      <ul className="list-disc pl-6 mb-6 text-slate-700 space-y-2">
+        <li><strong>Nationalité couverte par une convention d'établissement</strong> (Sénégal, Tunisie, Algérie notamment) : cadre « Convention d'établissement » dans TAECHIR.</li>
+        <li><strong>Né au Maroc</strong> et y résidant régulièrement, ou <strong>descendant de mère marocaine</strong>.</li>
+        <li><strong>Conjoint de Marocain</strong>, si l'étudiant s'est marié pendant ses études.</li>
+        <li><strong>Jeune professionnel français</strong> de 18 à 35 ans, dans le cadre de l'accord de 2001 (voir{' '}
+          <Link to="/blog/jeune-professionnel-francais-maroc-accord-2001-sans-anapec" className="text-indigo-600 hover:underline">notre article dédié</Link>).
+        </li>
+        <li><strong>Résidence au Maroc depuis plus de dix ans</strong> : la catégorie existe, mais la prise en compte des années passées sous carte « étudiant » est à confirmer auprès du guichet TAECHIR avant de déposer.</li>
+      </ul>
+      <P>
+        La liste complète et les pièces exigées pour chaque cas sont dans{' '}
+        <Link to="/blog/dispense-anapec-categories-exemptees-maroc" className="text-indigo-600 hover:underline">notre article sur les catégories dispensées de l'ANAPEC</Link>.
+      </P>
+
+      <ChecklistBox />
+
+      <H2>Le calendrier : ne pas laisser expirer la carte « étudiant »</H2>
+      <P>
+        La carte « étudiant » est liée à l'inscription. Une fois le diplôme obtenu, elle ne peut plus
+        être renouvelée au titre des études. Tout l'enjeu est donc d'obtenir le contrat visé
+        <strong> avant son échéance</strong>, afin que le salarié puisse demander à la DGSN sa carte
+        « salarié » alors qu'il est encore en séjour régulier.
+      </P>
+      <Table
+        rows={[
+          ['Étape', 'Délai indicatif', 'Point de vigilance'],
+          ['Offre d\'emploi et attestation ANAPEC', 'Jusqu\'à 20 jours (48 h si profil rare)', 'Lancer dès la promesse d\'embauche, sans attendre la soutenance'],
+          ['Contrat au modèle officiel sur TAECHIR', '10 jours après dépôt complet', 'Signatures légalisées, date de début postérieure au visa'],
+          ['Immatriculation CNSS', 'Dès la prise de poste', 'Déclaration dès le premier mois de salaire'],
+          ['Carte de séjour « salarié » à la DGSN', 'Variable selon la préfecture', 'Déposer avant l\'expiration de la carte « étudiant »'],
+        ]}
+      />
+      <P>
+        Concrètement, le bon réflexe est de lancer la procédure ANAPEC dans les dernières semaines
+        du cursus, dès que la décision d'embauche est prise, et de fixer la date de début du contrat
+        quelques semaines après le dépôt TAECHIR. Le diplôme définitif n'étant pas toujours délivré
+        immédiatement, prévoyez une attestation de réussite de l'établissement.
+      </P>
+      <Tip>
+        Le contrat de l'étranger est toujours à durée déterminée et soumis à renouvellement. Pour un
+        premier emploi, une durée d'un an est le cas le plus courant ; les options sont comparées
+        dans{' '}
+        <Link to="/blog/cdd-cdi-salarie-etranger-maroc-contrat-taechir" className="text-indigo-600 hover:underline">notre article CDD ou CDI pour un salarié étranger</Link>.
+      </Tip>
+
+      <H2>Changer la mention de la carte de séjour</H2>
+      <P>
+        Une fois le contrat visé, le salarié dépose auprès du service des étrangers de la DGSN de
+        son lieu de résidence une demande de carte d'immatriculation portant la mention « salarié ».
+        Il fournit en principe le contrat visé, une attestation de travail, son passeport, un
+        justificatif de logement et des photos ; la liste exacte varie selon les préfectures. Les
+        étapes sont détaillées dans{' '}
+        <Link to="/blog/carte-sejour-etranger-maroc-dgsn" className="text-indigo-600 hover:underline">notre guide de la carte de séjour</Link>.
+      </P>
+      <Info>
+        Le changement de statut n'efface pas l'historique : des années de séjour régulier sous carte
+        « étudiant » puis « salarié » constituent un parcours cohérent, utile plus tard pour une
+        demande de carte de résident. Un trou de quelques mois sans titre, en revanche, crée une
+        rupture difficile à expliquer.
+      </Info>
+
+      <H2>Les erreurs à éviter</H2>
+      <ul className="list-disc pl-6 mb-6 text-slate-700 space-y-2">
+        <li><strong>Prolonger le stage</strong> au-delà de la convention le temps que le visa arrive.</li>
+        <li><strong>Faire démarrer le contrat</strong> au lendemain de la soutenance, avant le visa : le contrat ne prend effet qu'à la date du visa (art. 516).</li>
+        <li><strong>Supposer une dispense</strong> parce que le candidat est diplômé au Maroc ou y vit depuis longtemps, sans pièce qui la fonde.</li>
+        <li><strong>Attendre l'expiration de la carte « étudiant »</strong> pour lancer les démarches.</li>
+        <li><strong>Oublier la clause de frais de retour</strong> exigée par l'article 518, même pour un salarié déjà présent au Maroc.</li>
+      </ul>
+
+      <Info>
+        Cet article est informatif et ne remplace pas un conseil juridique. Les pratiques des
+        guichets TAECHIR et des services de la DGSN peuvent varier. Sources : Code du travail (loi
+        n° 65-99), art. 516 à 521 ; loi n° 02-03 relative à l'entrée et au séjour des étrangers au
+        Royaume du Maroc ; ministère du Travail, « Procédure d'emploi des salariés étrangers au
+        Maroc » (mise à jour juillet 2019) et « Guide pour recruter un salarié étranger au Maroc »
+        (janvier 2020) ; GADEM, guide juridique « Le droit au travail des étudiants ».
+      </Info>
+
+      <Divider />
+
+      <LeadBox
+        title="Vous voulez embaucher votre stagiaire étranger ?"
+        cta="Être mis en relation avec un cabinet"
+      >
+        <p>
+          Un cabinet partenaire vérifie si votre candidat relève d'une catégorie dispensée, prépare
+          l'offre ANAPEC et le dossier TAECHIR et cale le calendrier sur l'échéance de sa carte de
+          séjour. La mise en relation est gratuite et sans engagement.
+        </p>
+      </LeadBox>
+
+      <FAQ
+        items={[
+          { q: 'Un étudiant étranger peut-il travailler au Maroc pendant ses études ?', a: 'Les textes ne prévoient pas de régime spécifique. La carte « étudiant » n\'autorise pas à travailler : un emploi, même à temps partiel, suppose la procédure de droit commun, avec attestation ANAPEC (sauf dispense) et contrat visé par le ministère du Travail.' },
+          { q: 'Un étranger diplômé d\'une école marocaine est-il dispensé de l\'attestation ANAPEC ?', a: 'Non. Le diplôme marocain ne fait pas partie des catégories dispensées. Une dispense peut exister pour d\'autres raisons : convention d\'établissement (Sénégal, Tunisie, Algérie), naissance au Maroc, conjoint de Marocain, jeune professionnel français.' },
+          { q: 'La carte de séjour étudiant devient-elle automatiquement une carte salarié ?', a: 'Non. Il faut d\'abord obtenir le contrat de travail visé sur TAECHIR, puis demander à la DGSN une carte d\'immatriculation portant la mention « salarié », de préférence avant l\'expiration de la carte « étudiant ».' },
+          { q: 'Peut-on garder le jeune diplômé en stage en attendant le visa ?', a: 'C\'est risqué. Un stage qui se prolonge après la fin du cursus ou qui correspond à un vrai poste peut être requalifié en contrat de travail, et donc en emploi d\'un étranger sans autorisation (amende de 2 000 à 5 000 DH par contrat).' },
+          { q: 'Quand lancer la procédure pour embaucher un étudiant étranger ?', a: 'Dès la décision d\'embauche, idéalement dans les dernières semaines du cursus : comptez jusqu\'à 20 jours pour l\'ANAPEC et environ 10 jours pour le visa TAECHIR, avant la demande de carte de séjour.' },
+        ]}
+      />
+    </>
+  );
+}
+
 export const articles: Article[] = [
   {
     slug: 'guide-recruter-salarie-etranger-maroc-2026',
@@ -7354,6 +7543,16 @@ export const articles: Article[] = [
     category: 'Obligations',
     excerpt: 'L\'amende de 2 000 à 5 000 DH par contrat n\'est que la partie visible : sans visa, le contrat n\'a pas d\'existence juridique et le salarié ne peut pas obtenir sa carte de séjour. Ce que risque l\'employeur et comment régulariser.',
     Content: Article45Content,
+  },
+  {
+    slug: 'embaucher-etudiant-etranger-diplome-maroc-carte-sejour-salarie',
+    title: 'Embaucher un étudiant étranger diplômé au Maroc : de la carte « étudiant » au contrat visé',
+    description: 'Stagiaire ou jeune diplômé étranger formé au Maroc : la carte étudiant n\'autorise pas à travailler et le diplôme marocain ne dispense pas de l\'ANAPEC. Dispenses possibles, calendrier TAECHIR et changement de carte de séjour.',
+    date: '8 décembre 2026',
+    readTime: 7,
+    category: 'Procédure',
+    excerpt: 'Votre stagiaire étranger vient d\'obtenir son diplôme et vous voulez l\'embaucher ? Carte étudiant, attestation ANAPEC, dispenses, contrat visé et carte « salarié » : le bon ordre pour éviter toute période irrégulière.',
+    Content: Article46Content,
   },
 ];
 
