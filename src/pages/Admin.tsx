@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState, useCallback, FormEvent, ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { articles } from '../blog/articles';
+import { CAMPAGNE_PREPAREE } from '../data/campagnePreparee';
 import {
   Globe, Lock, LogOut, RefreshCw, Trash2, Inbox,
   CheckCircle2, Circle, AlertTriangle, KeyRound, Building2, Reply, Send, X,
@@ -753,8 +754,46 @@ function NewsletterTab({ password }: { password: string }) {
     setSelected([]); setSubject(''); setIntro('');
   };
 
+  /* Campagne préparée : un seul bouton = synchroniser les leads, puis envoyer. */
+  const cleEnvoyee = `campagne-envoyee:${CAMPAGNE_PREPAREE.id}`;
+  const [prepEnvoyee, setPrepEnvoyee] = useState(() => {
+    try { return localStorage.getItem(cleEnvoyee) === '1'; } catch { return false; }
+  });
+  const envoyerPreparee = async () => {
+    if (!confirm(
+      `Envoyer « ${CAMPAGNE_PREPAREE.subject} » à tous les contacts de la liste (leads synchronisés + abonnés) ?\n\nCette action est irréversible.`,
+    )) return;
+    setBusy('send'); setError(''); setSuccess('');
+    const sy = await postJson('/api/admin/newsletter', { password, action: 'sync' });
+    if (!sy.ok) { setBusy(''); setError(sy.message); return; }
+    const r = await postJson('/api/admin/newsletter', {
+      password, action: 'send', subject: CAMPAGNE_PREPAREE.subject, intro: CAMPAGNE_PREPAREE.intro, articles: [],
+    });
+    setBusy('');
+    if (!r.ok) { setError(r.message); return; }
+    try { localStorage.setItem(cleEnvoyee, '1'); } catch { /* sans effet */ }
+    setPrepEnvoyee(true);
+    setSuccess(`Campagne « ${CAMPAGNE_PREPAREE.subject} » envoyée (${sy.data.imported} lead(s) synchronisé(s) avant l'envoi).`);
+    const s = await postJson('/api/admin/newsletter', { password, action: 'status' });
+    if (s.ok) setStatus({ subscribers: s.data.subscribers, listName: s.data.listName });
+  };
+
   return (
     <div className="space-y-6">
+      {CAMPAGNE_PREPAREE.active && !prepEnvoyee && (
+        <Panel title="Campagne préparée, prête à partir"
+               subtitle="Un seul clic : les leads sont synchronisés vers la liste Brevo, puis le message part à toute la liste.">
+          {error && <Notice kind="error">{error}</Notice>}
+          <p className="text-sm text-slate-500 mb-1">Objet</p>
+          <p className="font-semibold text-slate-900 mb-3">{CAMPAGNE_PREPAREE.subject}</p>
+          <pre className="whitespace-pre-wrap text-sm text-slate-700 bg-slate-50 border border-slate-200 rounded-xl p-4 max-h-96 overflow-y-auto font-sans">{CAMPAGNE_PREPAREE.intro}</pre>
+          <button onClick={envoyerPreparee} disabled={busy !== ''}
+            className="mt-4 inline-flex items-center gap-2 px-5 py-2.5 bg-indigo-600 text-white rounded-lg font-semibold text-sm hover:bg-indigo-700 transition-colors disabled:opacity-60 disabled:cursor-not-allowed">
+            {busy === 'send' ? <RefreshCw className="w-4 h-4 animate-spin" /> : <Send className="w-4 h-4" />}
+            {busy === 'send' ? 'Envoi en cours…' : `Envoyer à tous (${status?.subscribers ?? '?'} abonné(s) + nouveaux leads)`}
+          </button>
+        </Panel>
+      )}
       <Panel title="Liste de diffusion"
              subtitle="Les campagnes partent via Brevo, avec lien de désinscription.">
         {error && <Notice kind="error">{error}</Notice>}
