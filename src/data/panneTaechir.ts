@@ -12,7 +12,7 @@ export const PANNE_TAECHIR_ACTIVE = false;
    accessible du lundi au vendredi, de 9 h à 16 h. En dehors de ces horaires,
    l'adresse renvoie vers cette page d'avis (titre « Maintenance »), ce qui
    n'est pas une panne. Bandeau d'information affiché tant que c'est `true`. */
-export const TAECHIR_RETABLIE = true;
+export const TAECHIR_RETABLIE = false;
 export const TAECHIR_HORAIRES = 'du lundi au vendredi, de 9 h à 16 h (heure du Maroc)';
 export const TAECHIR_VERIFIE_LE = '13 décembre 2026';
 
