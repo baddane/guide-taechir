@@ -5,7 +5,16 @@
    officielle répond de nouveau, puis se désactive. Ne pas renommer la
    constante ni changer le format de la ligne : le workflow la modifie par
    remplacement de texte. */
-export const PANNE_TAECHIR_ACTIVE = true;
+export const PANNE_TAECHIR_ACTIVE = false;
+
+/* Rétablissement (vérifié le 13/12/2026 depuis le Maroc) : la plateforme
+   affiche un avis du ministère annonçant que le service « Taechir » est
+   accessible du lundi au vendredi, de 9 h à 16 h. En dehors de ces horaires,
+   l'adresse renvoie vers cette page d'avis (titre « Maintenance »), ce qui
+   n'est pas une panne. Bandeau d'information affiché tant que c'est `true`. */
+export const TAECHIR_RETABLIE = true;
+export const TAECHIR_HORAIRES = 'du lundi au vendredi, de 9 h à 16 h (heure du Maroc)';
+export const TAECHIR_VERIFIE_LE = '13 décembre 2026';
 
 /* Date de signalement de la panne (affichée dans le bandeau). */
 export const PANNE_TAECHIR_DEPUIS = '17 novembre 2026';
