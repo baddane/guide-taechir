@@ -20,9 +20,10 @@ import { NOINDEX_PAGES } from '../seo/meta';
 
 const STORAGE_KEY = 'gt_admin_pw';
 
-type Tab = 'contacts' | 'leads' | 'outreach' | 'newsletter' | 'composer';
+type Tab = 'ventes' | 'contacts' | 'leads' | 'outreach' | 'newsletter' | 'composer';
 
 const TABS: { key: Tab; label: string }[] = [
+  { key: 'ventes', label: 'Ventes' },
   { key: 'contacts', label: 'Messages' },
   { key: 'leads', label: 'Leads' },
   { key: 'outreach', label: 'Outreach' },
@@ -1293,7 +1294,8 @@ export function Admin() {
           {TABS.map(({ key, label }) => {
             const active = tab === key;
             const badge =
-              key === 'contacts' ? unreadContacts : key === 'leads' ? unreadLeads : 0;
+              key === 'contacts' ? unreadContacts : key === 'leads' ? unreadLeads
+                : key === 'ventes' ? leads.filter((l) => l.source === 'guide-paiement' && !l.is_read).length : 0;
             return (
               <button
                 key={key}
@@ -1313,6 +1315,7 @@ export function Admin() {
           })}
         </div>
 
+        {tab === 'ventes' && <VentesTab leads={leads} />}
         {tab === 'outreach' && <OutreachTab password={password} />}
         {tab === 'newsletter' && <NewsletterTab password={password} />}
         {tab === 'composer' && <ComposerTab password={password} />}
@@ -1480,6 +1483,72 @@ export function Admin() {
         <div className="fixed bottom-6 left-1/2 -translate-x-1/2 z-[210] flex items-center gap-2 bg-slate-900 text-white text-sm font-medium px-4 py-3 rounded-xl shadow-lg">
           <CheckCircle2 className="w-4 h-4 text-emerald-400" /> {toast}
         </div>
+      )}
+    </div>
+  );
+}
+
+
+/**
+ * Ventes du guide payant (leads « guide-paiement », enregistrés par
+ * /api/guide/acces au premier téléchargement). Demande de l'exploitant du
+ * 14/12/2026 : voir les ventes TAECHIR dans l'admin TAECHIR, d'un coup d'œil,
+ * sans passer par le filtre de l'onglet Leads.
+ */
+function VentesTab({ leads }: { leads: Lead[] }) {
+  const ventes = leads.filter((l) => l.source === 'guide-paiement');
+  const dh = (l: Lead) => {
+    const m = String((l.details as Record<string, unknown> | null)?.montant ?? '');
+    const n = parseFloat(m.replace(/[^0-9,.]/g, '').replace(',', '.'));
+    return Number.isFinite(n) ? n : 0;
+  };
+  const total = ventes.reduce((s, l) => s + dh(l), 0);
+  const mois = new Date().toISOString().slice(0, 7);
+  const duMois = ventes.filter((l) => l.created_at.startsWith(mois));
+  const fmt = (d: string) =>
+    new Date(d).toLocaleString('fr-FR', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Africa/Casablanca' });
+
+  return (
+    <div>
+      <div className="grid grid-cols-3 gap-3 mb-6">
+        {[
+          { label: 'Ventes au total', value: String(ventes.length) },
+          { label: 'Ce mois-ci', value: String(duMois.length) },
+          { label: 'Chiffre d\u2019affaires', value: `${total.toLocaleString('fr-FR')} DH` },
+        ].map((k) => (
+          <div key={k.label} className="bg-white border border-slate-200 rounded-xl p-4">
+            <div className="text-xs font-semibold uppercase tracking-wide text-slate-400">{k.label}</div>
+            <div className="text-2xl font-bold text-slate-900 mt-1">{k.value}</div>
+          </div>
+        ))}
+      </div>
+      {ventes.length === 0 ? (
+        <div className="bg-white border border-slate-200 rounded-xl p-10 text-center text-slate-500">
+          Aucune vente du guide pour le moment.
+        </div>
+      ) : (
+        <ul className="flex flex-col gap-3">
+          {ventes.map((l) => {
+            const d = (l.details ?? {}) as Record<string, unknown>;
+            const canal = [d.utm_source, d.utm_medium, d.utm_campaign].filter(Boolean).join(' / ');
+            const anterieur = leads.find((x) => x.email === l.email && x.source !== 'guide-paiement' && x.created_at < l.created_at);
+            return (
+              <li key={l.id} className="bg-white border border-slate-200 rounded-xl p-4">
+                <div className="flex items-center justify-between gap-3 flex-wrap">
+                  <span className="font-semibold text-slate-900 break-all">{l.email}</span>
+                  <span className="text-sm font-bold text-emerald-700 bg-emerald-50 border border-emerald-100 px-2 py-0.5 rounded-full">
+                    {String(d.montant ?? '')}{d.livemode === false ? ' · TEST' : ''}
+                  </span>
+                </div>
+                <div className="text-sm text-slate-500 mt-1">{fmt(l.created_at)}</div>
+                <div className="text-sm text-slate-600 mt-2">
+                  Canal : {canal || 'direct ou inconnu'}
+                  {anterieur && ` · contact depuis le ${new Date(anterieur.created_at).toLocaleDateString('fr-FR')} (${anterieur.source})`}
+                </div>
+              </li>
+            );
+          })}
+        </ul>
       )}
     </div>
   );
