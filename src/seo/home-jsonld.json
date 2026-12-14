@@ -67,7 +67,7 @@
           "name": "Combien de temps prend la procédure Taechir ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Le délai total dépend du profil du salarié. Pour un profil standard, l'attestation ANAPEC prend jusqu'à 20 jours ouvrables, auxquels s'ajoutent jusqu'à 10 jours pour le visa du Ministère, soit environ 30 jours au total. Pour un profil rare (listes A1/A2) ou un renouvellement, l'ANAPEC traite en 48h, soit environ 12 jours au total. Les salariés dispensés d'ANAPEC (Algérie, Tunisie, Sénégal, CFC, époux de marocain...) bénéficient uniquement du délai visa de 10 jours."
+            "text": "Le délai total dépend du profil du salarié. Depuis la procédure ANAPEC du 26 juin 2024, la prise en charge d'une demande d'attestation prend environ 60 jours en moyenne. L'attestation arrive ensuite 30 jours après paiement de la facture pour un profil standard, ou 5 jours pour un profil rare (listes A1/A2) ou un renouvellement. S'ajoutent jusqu'à 10 jours pour le visa du Ministère : comptez environ 2 à 3 mois et demi au total. Les salariés dispensés d'ANAPEC (Algérie, Tunisie, Sénégal, CFC, époux de marocain...) bénéficient uniquement du délai visa de 10 jours."
           }
         },
         {
@@ -75,7 +75,7 @@
           "name": "Quel est le coût exact de la procédure Taechir ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "La plateforme TAECHIR et le visa du Ministère sont gratuits. Les frais sont ceux de l'ANAPEC (si vous n'êtes pas dispensé) : 5 000 Dhs HT pour le premier dossier (avec annonce obligatoire de 20 jours), 1 500 Dhs HT pour chaque dossier supplémentaire du même poste (plafonné à 5 par an), et 1 500 Dhs HT pour les profils rares ou les renouvellements (sans obligation d'annonce, traitement en 48h)."
+            "text": "La plateforme TAECHIR et le visa du Ministère sont gratuits. Les frais sont ceux de l'ANAPEC (si vous n'êtes pas dispensé) : 5 000 Dhs HT pour le premier dossier (avec annonce obligatoire), 1 500 Dhs HT pour chaque dossier supplémentaire du même poste (4 au plus par an), et 1 500 Dhs HT pour les profils rares ou les renouvellements (sans obligation d'annonce)."
           }
         },
         {
@@ -99,7 +99,7 @@
           "name": "Comment se passe le renouvellement du contrat de travail d'un étranger au Maroc ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "La demande de renouvellement est introduite sur la plateforme TAECHIR. Si le salarié reste chez le même employeur au même poste, la procédure est simplifiée : délai ANAPEC réduit à 48h et frais de 1 500 Dhs HT. Le dossier physique nécessitera notamment les 3 derniers mois de déclarations CNSS et la copie de la carte de séjour."
+            "text": "La demande de renouvellement est introduite sur la plateforme TAECHIR. Si le salarié reste chez le même employeur au même poste, la procédure ANAPEC est simplifiée : pas d'annonce, attestation 5 jours après paiement et frais de 1 500 Dhs HT ; la demande se dépose au moins 2 mois avant l'échéance du contrat. Le dossier physique nécessitera notamment les 3 derniers mois de déclarations CNSS et la copie de la carte de séjour."
           }
         },
         {
@@ -155,7 +155,7 @@
           "name": "Les entreprises d'offshoring au Maroc bénéficient-elles d'avantages pour recruter des étrangers via Taechir ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Le secteur de l'offshoring au Maroc (centres d'appels, BPO, ITO) recrute fréquemment des profils étrangers, notamment francophones et hispanophones. Les entreprises installées dans les zones franches ou bénéficiant du statut CFC (Casablanca Finance City) peuvent être dispensées de l'attestation ANAPEC, ce qui accélère la procédure Taechir. Pour les autres entreprises d'offshoring, les profils techniques rares (développeurs, data scientists) figurant sur les listes A1/A2 bénéficient d'un traitement ANAPEC accéléré en 48h."
+            "text": "Le secteur de l'offshoring au Maroc (centres d'appels, BPO, ITO) recrute fréquemment des profils étrangers, notamment francophones et hispanophones. Les entreprises installées dans les zones franches ou bénéficiant du statut CFC (Casablanca Finance City) peuvent être dispensées de l'attestation ANAPEC, ce qui accélère la procédure Taechir. Pour les autres entreprises d'offshoring, les profils techniques rares (développeurs, data scientists) figurant sur les listes A1/A2 bénéficient de la procédure ANAPEC simplifiée, sans annonce."
           }
         }
       ]

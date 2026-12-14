@@ -228,17 +228,17 @@ function Article1Content() {
       <Table
         rows={[
           ['Situation', 'Délai ANAPEC', 'Frais HT'],
-          ['Profil standard (1er dossier)', '20 jours ouvrables', '5 000 Dhs'],
-          ['Profil standard (dossiers supplémentaires, même métier)', '20 jours ouvrables', '1 500 Dhs'],
-          ['Profil rare — listes A1/A2', '48 heures', '1 500 Dhs'],
+          ['Profil standard (1er dossier)', '≈ 60 j de prise en charge + 30 j après paiement', '5 000 Dhs'],
+          ['Profil standard (dossiers supplémentaires, même métier)', '≈ 60 j + 30 j après paiement', '1 500 Dhs'],
+          ['Profil rare — listes A1/A2', '≈ 60 j + 5 j après paiement', '1 500 Dhs'],
           ['Catégorie dispensée', 'Pas de délai ANAPEC', '0 Dhs'],
         ]}
       />
       <P>
         Franchement, 5 000 Dhs pour un premier dossier, c'est cher. Mais c'est le tarif.
-        L'ANAPEC publie une annonce pendant 20 jours ouvrables — dans les faits, ça fait presque
-        un mois calendaire. Si personne ne se manifeste, vous avez votre attestation.
-        Pour les profils rares (listes A1/A2), pas d'annonce : 48 heures et 1 500 Dhs. Si votre
+        Comptez environ 60 jours de prise en charge, puis l'attestation 30 jours après paiement de la facture —
+        près de trois mois en tout (procédure ANAPEC du 26 juin 2024). Si personne ne convient, vous avez votre attestation.
+        Pour les profils rares (listes A1/A2), pas d'annonce : attestation 5 jours après paiement, et 1 500 Dhs. Si votre
         profil rentre dedans, c'est une vraie bénédiction.
       </P>
 
@@ -323,8 +323,8 @@ function Article1Content() {
         rows={[
           ['Phase', 'Durée estimée', 'Ce qui se passe vraiment'],
           ['Préparation du dossier', '3–7 jours', 'Courir après les docs, légalisation chez l\'adoul'],
-          ['Traitement ANAPEC (standard)', '20 jours ouvrables', 'L\'annonce tourne, on attend. On attend.'],
-          ['Traitement ANAPEC (profil rare)', '2 jours', 'Beaucoup plus supportable'],
+          ['Traitement ANAPEC (standard)', '≈ 60 j + 30 j après paiement', 'L\'annonce tourne, on attend. On attend.'],
+          ['Traitement ANAPEC (profil rare)', '≈ 60 j + 5 j après paiement', 'Pas d\'annonce, mais la prise en charge reste longue'],
           ['Dépôt & visa Ministère', '1–10 jours', 'Dépôt le matin, récépissé, puis on attend le visa'],
           ['Carte de séjour DGSN', '7–15 jours', 'Le salarié s\'en occupe, mais préparez les pièces'],
         ]}
@@ -379,8 +379,8 @@ function Article2Content() {
 
       <H3>1. Le profil standard — le plus courant et le plus long</H3>
       <P>
-        C'est le cas de base. L'ANAPEC publie une annonce pendant <strong>20 jours ouvrables</strong>.
-        Vingt jours ouvrables, ça fait presque un mois réel. Pendant ce temps, vous attendez.
+        C'est le cas de base. L'ANAPEC prend la demande en charge en <strong>60 jours en moyenne</strong>, puis délivre l'attestation <strong>30 jours</strong> après paiement de la facture.
+        Près de trois mois en tout (procédure du 26 juin 2024). Pendant ce temps, vous attendez.
         Si un candidat marocain se pointe avec les bonnes qualifications, l'ANAPEC peut
         théoriquement bloquer votre dossier. Mais dans les faits, pour un poste de développeur
         Java senior ou un ingénieur process industriel, les candidatures nationales qui matchent
@@ -396,9 +396,9 @@ function Article2Content() {
       <H3>2. Le profil rare (listes A1/A2) — la bonne surprise</H3>
       <P>
         Si le poste figure sur les listes A1 ou A2 de l'ANAPEC — des profils reconnus comme
-        introuvables au Maroc —, c'est le jackpot : pas d'annonce, <strong>48 heures</strong> de
-        traitement, et seulement <strong>1 500 Dhs HT</strong>. J'ai eu un dossier pour un CTO
-        à Rabat qui est sorti en une journée et demie. Mais attention : il faut que le poste
+        introuvables au Maroc —, c'est le jackpot : pas d'annonce, une attestation <strong>5 jours après paiement</strong> (après la
+        prise en charge, 60 jours en moyenne), et seulement <strong>1 500 Dhs HT</strong>. J'ai eu un dossier pour un CTO
+        à Rabat qui est sorti en quelques jours, sous l'ancienne procédure. Mais attention : il faut que le poste
         soit vraiment sur la liste, pas juste "similaire".
       </P>
 
@@ -414,10 +414,10 @@ function Article2Content() {
       <Table
         rows={[
           ['Type de dossier', 'Frais HT', 'Délai'],
-          ['1er dossier standard (avec annonce)', '5 000 Dhs', '20 jours ouvrables'],
-          ['Dossiers suivants, même métier/an', '1 500 Dhs', '20 jours ouvrables'],
-          ['Profil rare (liste A1 ou A2)', '1 500 Dhs', '48 heures'],
-          ['Renouvellement chez même employeur', '1 500 Dhs', '48 heures'],
+          ['1er dossier standard (avec annonce)', '5 000 Dhs', '≈ 60 j + 30 j après paiement'],
+          ['Dossiers suivants, même métier/an', '1 500 Dhs', '≈ 60 j + 30 j après paiement'],
+          ['Profil rare (liste A1 ou A2)', '1 500 Dhs', '≈ 60 j + 5 j après paiement'],
+          ['Renouvellement chez même employeur', '1 500 Dhs', '≈ 60 j + 5 j après paiement'],
           ['Catégorie dispensée', '0 Dhs', 'Pas de démarche ANAPEC'],
         ]}
       />
@@ -446,7 +446,7 @@ function Article2Content() {
       </P>
       <H3>L'attestation sort enfin</H3>
       <P>
-        Au bout des 20 jours (ou 48h pour les profils rares), l'ANAPEC vous donne l'attestation
+        Après paiement de la facture (30 jours, ou 5 pour les profils rares), l'ANAPEC vous envoie l'attestation
         d'activité. Gardez-la précieusement — c'est elle qui va dans votre dossier Ministère.
         Et surtout, notez bien : elle est datée, et elle a une durée de validité. Ne traînez pas
         pour la suite.
@@ -496,7 +496,7 @@ function Article3Content() {
 
       <H2>Le contexte : pourquoi des listes de profils rares ?</H2>
       <P>
-        La procédure standard d'attestation ANAPEC — 20 jours d'annonce, 5 000 Dhs — a du sens
+        La procédure standard d'attestation ANAPEC — annonce, près de trois mois, 5 000 Dhs — a du sens
         pour les postes où des candidats nationaux qualifiés existent. Mais pour les fonctions
         de direction et pour certains métiers structurellement absents du marché, imposer ce
         délai serait contre-productif : cela freinerait les investissements sans servir l'emploi
@@ -511,7 +511,7 @@ function Article3Content() {
       <P>
         Les listes A1 et A2 permettent à l'ANAPEC de reconnaître officiellement ces situations
         de pénurie structurelle. Pour les postes qui y figurent, la procédure se réduit à
-        48 heures et 1 500 Dhs.
+        pas d'annonce, une attestation 5 jours après paiement et 1 500 Dhs.
       </P>
 
       <H2>La liste A1 : le niveau hiérarchique, pas le métier</H2>
@@ -608,7 +608,7 @@ function Article3Content() {
       <Table
         rows={[
           ['Critère', 'Profil standard', 'Profil rare (A1/A2)'],
-          ['Délai ANAPEC', '20 jours ouvrables', '48 heures'],
+          ['Délai ANAPEC', '≈ 60 j + 30 j après paiement', '≈ 60 j + 5 j après paiement'],
           ['Frais ANAPEC', '5 000 Dhs HT', '1 500 Dhs HT'],
           ['Annonce obligatoire', 'Oui', 'Non'],
           ['Délai visa Ministère', '10 jours max', '10 jours max'],
@@ -698,7 +698,7 @@ function Article4Content() {
       <P>
         J'ai accompagné une boîte IT à Rabat qui recrutait un développeur tunisien. Ils avaient
         déjà payé l'ANAPEC avant de me consulter. Quand je leur ai dit que c'était inutile pour
-        un Tunisien... le gérant n'était pas content. 5 000 Dhs et 20 jours dans le vent.
+        un Tunisien... le gérant n'était pas content. 5 000 Dhs et des semaines dans le vent.
         Vérifiez toujours la nationalité en premier.
       </P>
       <Info>
@@ -794,7 +794,7 @@ function Article4Content() {
       <H2>Et les profils A1/A2 ?</H2>
       <P>
         Techniquement, les listes A1 et A2 ne sont pas une vraie dispense — il y a quand
-        même un passage ANAPEC. Mais 48 heures et 1 500 Dhs au lieu de 20 jours et 5 000 Dhs...
+        même un passage ANAPEC. Mais pas d'annonce et 1 500 Dhs au lieu de 5 000 Dhs...
         dans les faits, ça y ressemble beaucoup. Pas d'annonce publique, pas d'attente.
         Beaucoup de gens les mettent dans le même panier que les dispenses, et je comprends
         pourquoi.
@@ -827,7 +827,7 @@ function Article5Content() {
       <P>
         Quand vous renouvelez chez le même employeur et pour le même poste, l'administration
         considère que la question de la priorité nationale a déjà été tranchée. Résultat :
-        l'ANAPEC passe de 20 jours à 48 heures, et les frais tombent de 5 000 à 1 500 Dhs.
+        plus d'annonce, l'attestation arrive 5 jours après paiement au lieu de 30, et les frais tombent de 5 000 à 1 500 Dhs. Déposez la demande au moins deux mois avant l'échéance.
         C'est quand même une belle différence.
       </P>
       <P>
@@ -852,7 +852,7 @@ function Article5Content() {
         pour :
       </P>
       <ul className="list-disc pl-6 space-y-2 text-slate-700 mb-6">
-        <li>L'ANAPEC (48h, mais faut quand même les lancer)</li>
+        <li>L'ANAPEC (procédure simplifiée, mais à lancer au moins deux mois avant)</li>
         <li>Regénérer le contrat sur TAECHIR, l'imprimer, le signer, le légaliser</li>
         <li>Le visa Ministère (jusqu'à 10 jours)</li>
         <li>Les demandes de pièces complémentaires — ça arrive plus souvent qu'on ne croit</li>
@@ -875,7 +875,7 @@ function Article5Content() {
           ['Contrat TAECHIR', '3 exemplaires légalisés', 'Même procédure que le premier, rien de nouveau'],
           ['Bordereaux CNSS', '3 derniers mois', 'Prouve que vous avez bien déclaré le salarié'],
           ['Carte de séjour DGSN', 'Copie de la carte en cours', 'Doit être valide ou en renouvellement'],
-          ['Attestation ANAPEC', '48h, 1 500 Dhs', 'Sauf si dispensé (Tunisien, CFC, etc.)'],
+          ['Attestation ANAPEC', 'Simplifiée, 1 500 Dhs', 'Sauf si dispensé (Tunisien, CFC, etc.)'],
           ['RC ou statuts', 'Seulement si modifiés', 'Si rien n\'a changé, pas besoin'],
         ]}
       />
@@ -917,7 +917,7 @@ function Article5Content() {
         directeur des opérations. L'employeur a fait le renouvellement normalement.
         Refusé. Le Ministère a considéré que c'était un nouveau poste — nouveau dossier,
         nouveau passage ANAPEC. Heureusement le profil rentrait dans la liste A1,
-        donc c'est passé en 48h. Mais ça aurait pu être bien pire.
+        donc c'est passé en procédure simplifiée. Mais ça aurait pu être bien pire.
       </P>
       <P>
         Mon conseil : en cas de promotion, appelez le guichet du Ministère avant de
@@ -980,7 +980,7 @@ function Article6Content() {
       <P>
         Deux cas de figure, et les deux font mal. Premier cas : vous cochez "profil rare"
         alors que le poste n'est pas sur les listes A1/A2. L'ANAPEC requalifie en standard,
-        vous repartez pour 20 jours d'attente et les frais montent à 5 000 Dhs.
+        vous repartez pour des mois d'attente et les frais montent à 5 000 Dhs.
       </P>
       <P>
         Deuxième cas, plus bête encore : vous mettez "standard" alors que le profil
@@ -1575,7 +1575,7 @@ function Article10Content() {
         régionaux de multinationales, de banques d'investissement, de sociétés de gestion.
         Leurs cadres étrangers sont <strong>totalement dispensés d'ANAPEC</strong> — c'est
         dans la loi. Une lettre de CFC, et c'est réglé. Pas de frais ANAPEC, pas de délai
-        de 20 jours.
+        de trois mois.
       </P>
       <H3>L'offshoring "classique"</H3>
       <P>
@@ -1597,7 +1597,7 @@ function Article10Content() {
       <H2>Pour les cadres : les listes A1/A2 sont vos amies</H2>
       <P>
         Même sans statut CFC, vos cadres seniors ont de bonnes chances de passer par
-        la procédure allégée — 48 heures et 1 500 Dhs au lieu de 20 jours et 5 000 Dhs.
+        la procédure allégée — pas d'annonce et 1 500 Dhs au lieu de 5 000 Dhs.
         Comment ? Grâce aux listes A1 et A2 de l'ANAPEC.
       </P>
       <P>
@@ -1621,7 +1621,7 @@ function Article10Content() {
       <H2>Les agents et superviseurs : là c'est plus compliqué</H2>
       <P>
         Pour les profils opérationnels — agents de call center, chargés de clientèle,
-        superviseurs juniors — c'est la procédure standard : 20 jours ANAPEC, 5 000 Dhs
+        superviseurs juniors — c'est la procédure standard : environ trois mois d'ANAPEC, 5 000 Dhs
         pour le premier dossier. Pas de raccourci.
       </P>
       <P>
@@ -1634,7 +1634,7 @@ function Article10Content() {
         J'ai accompagné un centre à Casablanca Nearshore qui recrutait des agents néerlandophones
         pour un client belge. On a présenté le cas à l'ANAPEC régionale avec des chiffres —
         nombre de locuteurs néerlandais au Maroc, résultats de la publication d'annonces
-        précédentes sans réponse. Ça a marché, traitement en 48h.
+        précédentes sans réponse. Ça a marché, traitement en procédure simplifiée.
       </P>
       <Warning>
         Attention : le critère linguistique seul ne suffit pas formellement pour qualifier
@@ -1684,11 +1684,11 @@ function Article10Content() {
       <Table
         rows={[
           ['Profil', 'Statut probable', 'Procédure', 'Délai'],
-          ['Directeur de site', 'Liste A1', 'ANAPEC 48h + TAECHIR', '2–3 semaines'],
-          ['CTO / responsable IT', 'Liste A1 ou A2', 'ANAPEC 48h + TAECHIR', '2–3 semaines'],
-          ['Expert senior (KPO)', 'Liste A2', 'ANAPEC 48h + TAECHIR', '2–3 semaines'],
-          ['Agent langue rare (néerlandais...)', 'À voir avec ANAPEC', 'Consulter l\'agence d\'abord', '3–5 semaines'],
-          ['Agent langue courante', 'Standard', 'ANAPEC 20j + TAECHIR', '5–7 semaines'],
+          ['Directeur de site', 'Liste A1', 'ANAPEC simplifiée + TAECHIR', '2–3 mois'],
+          ['CTO / responsable IT', 'Liste A1 ou A2', 'ANAPEC simplifiée + TAECHIR', '2–3 mois'],
+          ['Expert senior (KPO)', 'Liste A2', 'ANAPEC simplifiée + TAECHIR', '2–3 mois'],
+          ['Agent langue rare (néerlandais...)', 'À voir avec ANAPEC', 'Consulter l\'agence d\'abord', '2–4 mois'],
+          ['Agent langue courante', 'Standard', 'ANAPEC avec annonce + TAECHIR', '3–4 mois'],
           ['Personnel CFC', 'Dispensé', 'TAECHIR direct', '1–2 semaines'],
         ]}
       />
@@ -1749,9 +1749,9 @@ function Article11Content() {
       <Table
         rows={[
           ['Situation', 'Montant HT', 'Ce que ça implique'],
-          ['1er dossier standard', '5 000 Dhs', 'Annonce 20 jours, le plus cher'],
-          ['Dossier suivant même métier', '1 500 Dhs', 'Jusqu\'à 5 par an pour le même poste'],
-          ['Profil rare (A1 ou A2)', '1 500 Dhs', '48h de traitement, pas d\'annonce'],
+          ['1er dossier standard', '5 000 Dhs', 'Avec annonce, le plus cher et le plus long'],
+          ['Dossier suivant même métier', '1 500 Dhs', 'Jusqu\'à 4 par an pour le même poste'],
+          ['Profil rare (A1 ou A2)', '1 500 Dhs', 'Pas d\'annonce, attestation 5 jours après paiement'],
           ['Renouvellement même employeur', '1 500 Dhs', 'Procédure accélérée'],
           ['Dispensé (CFC, convention, etc.)', '0 Dhs', 'Vous ne passez pas par l\'ANAPEC'],
         ]}
@@ -1897,9 +1897,9 @@ function Article11Content() {
       </P>
       <H3>Le coût invisible du délai</H3>
       <P>
-        20 jours ouvrables d'attente ANAPEC pour un profil standard, c'est un mois
-        calendaire où le poste reste vide. Si le profil vous rapporte 50 000 Dhs par mois,
-        c'est 50 000 Dhs de manque à gagner. Ça n'apparaît sur aucune facture, mais c'est
+        Près de trois mois d'attente ANAPEC pour un profil standard, ce sont trois mois
+        où le poste reste vide. Si le profil vous rapporte 50 000 Dhs par mois,
+        c'est 150 000 Dhs de manque à gagner. Ça n'apparaît sur aucune facture, mais c'est
         bien réel. Raison de plus pour vérifier si votre profil peut passer en A1/A2.
       </P>
 
@@ -2284,7 +2284,7 @@ function Article16Content() {
         Voici l'élément clé que beaucoup ignorent : le personnel étranger d'une entreprise
         titulaire du statut CFC bénéficie généralement d'une <strong>dispense de l'attestation
         ANAPEC</strong>. Autrement dit, on saute l'étape la plus longue et la plus coûteuse de la
-        procédure (les fameux 20 jours et 5 000 Dhs).
+        procédure (l'annonce, les mois d'attente et les 5 000 Dhs).
       </P>
       <Info>
         Concrètement, pour un cadre étranger recruté par une société CFC, le dossier TAECHIR se
@@ -2435,14 +2435,14 @@ function Article18Content() {
         rows={[
           ['Motif', 'Ce qui se passe', 'Solution la plus courante'],
           ['Candidat marocain jugé apte trouvé', 'L\'annonce a fait remonter un profil compatible', 'Entretien obligatoire ; si le poste reste non pourvu, possibilité de relancer'],
-          ['Mauvaise catégorie choisie', 'Profil déclaré rare (A1/A2) mais requalifié en standard', 'Redépôt en catégorie standard, délai ANAPEC repart à 20 jours'],
+          ['Mauvaise catégorie choisie', 'Profil déclaré rare (A1/A2) mais requalifié en standard', 'Redépôt en catégorie standard, délai ANAPEC repart pour environ trois mois'],
           ['Intitulé de poste flou', 'Le poste ne correspond à aucun métier reconnu de la nomenclature', 'Reformuler le poste avec un intitulé et des missions clairement identifiables'],
           ['Annonce mal diffusée ou incomplète', 'Vice de forme sur la publication du poste', 'Nouvelle annonce, généralement sans repartir de zéro sur les frais déjà réglés'],
         ]}
       />
       <P>
         Le cas le plus mal vécu reste le premier : un candidat marocain « apte » a été identifié
-        pendant les 20 jours d'annonce. J'ai accompagné une PME à Salé qui recrutait un chef de
+        pendant la diffusion de l'annonce. J'ai accompagné une PME à Salé qui recrutait un chef de
         chantier tunisien — deux candidatures marocaines sont arrivées la dernière semaine. La loi
         oblige à recevoir ces candidats en entretien. Ça ne veut pas dire que le recrutement de
         l'étranger tombe automatiquement à l'eau : si le profil marocain ne correspond finalement
@@ -3470,7 +3470,7 @@ function Article24Content() {
         premier recrutement — et pas seulement par préférence légale. C'est aussi le choix
         le plus simple à gérer administrativement : un visa d'un an, une période d'essai qui
         permet de mettre fin à la relation sans les contraintes du CDD si ça ne convient pas,
-        et un renouvellement qui devient une formalité de 48 heures les années suivantes.
+        et un renouvellement qui devient une procédure ANAPEC simplifiée les années suivantes.
       </P>
       <P>
         La période d'essai d'un CDI — 3 mois pour un cadre, renouvelable une fois — joue
@@ -3554,7 +3554,7 @@ function Article24Content() {
         items={[
           { q: 'Le formulaire TAECHIR impose-t-il un type de contrat ?', a: 'Non. Vous choisissez CDD ou CDI selon la réalité du poste, mais ce choix détermine ensuite la durée du visa de travail délivré par le Ministère.' },
           { q: 'Un CDD peut-il être renouvelé indéfiniment pour un salarié étranger ?', a: 'Non, les mêmes limites légales qu\'un salarié marocain s\'appliquent. Au-delà de la durée maximale autorisée, la relation est automatiquement requalifiée en CDI, ce qui peut compliquer le dossier TAECHIR en cours.' },
-          { q: 'Quelle est la durée du visa TAECHIR pour un CDI ?', a: 'Généralement un an, renouvelable ensuite selon la procédure allégée (48 heures, 1 500 Dhs) décrite dans notre guide du renouvellement.' },
+          { q: 'Quelle est la durée du visa TAECHIR pour un CDI ?', a: 'Généralement un an, renouvelable ensuite selon la procédure allégée (sans annonce, 1 500 Dhs) décrite dans notre guide du renouvellement.' },
           { q: 'Que se passe-t-il si un CDD est rompu avant son terme ?', a: 'Sauf faute grave ou accord des deux parties, l\'employeur qui met fin au CDD par anticipation doit en principe des dommages-intérêts au salarié correspondant aux salaires restant dus jusqu\'à l\'échéance prévue.' },
         ]}
       />
@@ -5183,7 +5183,7 @@ function Article34Content() {
       <H2>Changer d'employeur, ce n'est jamais un renouvellement</H2>
       <P>
         On l'a vu dans notre guide sur le <Link to="/blog/renouvellement-contrat-travail-etranger-maroc" className="text-indigo-600 hover:underline">renouvellement du contrat de travail étranger</Link> :
-        la procédure allégée (48 heures, 1 500 Dhs) ne s'applique que si l'employeur ET le poste
+        la procédure allégée (sans annonce, 1 500 Dhs) ne s'applique que si l'employeur ET le poste
         restent identiques. Un changement d'employeur, même si le salarié occupe exactement le
         même métier chez le nouveau, remet le compteur à zéro aux yeux du Ministère : c'est un
         nouveau recrutement, avec un nouveau dossier ANAPEC et un nouveau visa TAECHIR, comme si
@@ -5192,15 +5192,15 @@ function Article34Content() {
       <Table
         rows={[
           ['Situation', 'Procédure ANAPEC applicable', 'Délai / frais'],
-          ['Nouvel employeur, poste inédit pour ce métier', 'Dossier standard, annonce ANAPEC', '20 jours ouvrables, 5 000 Dhs'],
-          ['Nouvel employeur, métier déjà couvert par une attestation existante', 'Dossier supplémentaire, même métier', '20 jours ouvrables, 1 500 Dhs'],
-          ['Nouvel employeur, profil sur listes A1/A2', 'Procédure allégée', '48 heures, 1 500 Dhs'],
+          ['Nouvel employeur, poste inédit pour ce métier', 'Dossier standard, annonce ANAPEC', '≈ 3 mois, 5 000 Dhs'],
+          ['Nouvel employeur, métier déjà couvert par une attestation existante', 'Dossier supplémentaire, même métier', '≈ 3 mois, 1 500 Dhs'],
+          ['Nouvel employeur, profil sur listes A1/A2', 'Procédure allégée', '≈ 2 mois, 1 500 Dhs'],
           ['Nouvel employeur, salarié dispensé (Tunisien, CFC, conjoint de Marocain…)', 'Pas d\'attestation ANAPEC requise', 'Directement le dossier TAECHIR'],
         ]}
       />
       <Info>
         La bonne nouvelle : contrairement à un tout premier recrutement, le nouvel employeur n'a
-        presque jamais à repasser par les 5 000 Dhs et les 20 jours du dossier « premier profil ».
+        presque jamais à repasser par les 5 000 Dhs et l'annonce du dossier « premier profil ».
         Si le métier a déjà été validé une fois par l'ANAPEC — peu importe pour quel employeur —,
         c'est le tarif « dossier supplémentaire » à 1 500 Dhs qui s'applique. Encore faut-il le
         signaler explicitement dans le dossier.
@@ -6970,7 +6970,7 @@ function Article46Content() {
         ne figure pas parmi les catégories dispensées de l'attestation d'activité ANAPEC. Dans le
         cadre « normal » de TAECHIR, l'employeur doit donc publier l'offre et obtenir l'attestation
         certifiant l'absence de candidat national, avec ses frais (5 000 DH HT pour un candidat) et
-        son délai (20 jours au plus pour un dossier complet). Le détail figure dans{' '}
+        son délai (environ 60 jours de prise en charge, puis 30 jours après paiement de la facture, selon la procédure du 26 juin 2024). Le détail figure dans{' '}
         <Link to="/blog/attestation-anapec-frais-delais-procedure" className="text-indigo-600 hover:underline">notre article sur l'attestation ANAPEC</Link>.
       </P>
       <P>
@@ -6978,7 +6978,7 @@ function Article46Content() {
         légalisation ou d'apostille d'un diplôme étranger et, en général, la question de
         l'équivalence (voir{' '}
         <Link to="/blog/equivalence-diplomes-etrangers-maroc" className="text-indigo-600 hover:underline">notre guide sur l'équivalence des diplômes</Link>).
-        Et si le poste relève d'un métier listé comme rare, la procédure accélérée de 48 heures
+        Et si le poste relève d'un métier listé comme rare, la procédure simplifiée, sans annonce,
         peut s'appliquer : voir{' '}
         <Link to="/blog/profils-rares-listes-a1-a2-anapec-maroc" className="text-indigo-600 hover:underline">les listes A1 et A2</Link>.
       </P>
@@ -7014,7 +7014,7 @@ function Article46Content() {
       <Table
         rows={[
           ['Étape', 'Délai indicatif', 'Point de vigilance'],
-          ['Offre d\'emploi et attestation ANAPEC', 'Jusqu\'à 20 jours (48 h si profil rare)', 'Lancer dès la promesse d\'embauche, sans attendre la soutenance'],
+          ['Offre d\'emploi et attestation ANAPEC', '≈ 60 j de prise en charge + 30 j après paiement (5 j si profil rare)', 'Lancer dès la promesse d\'embauche, sans attendre la soutenance'],
           ['Contrat au modèle officiel sur TAECHIR', '10 jours après dépôt complet', 'Signatures légalisées, date de début postérieure au visa'],
           ['Immatriculation CNSS', 'Dès la prise de poste', 'Déclaration dès le premier mois de salaire'],
           ['Carte de séjour « salarié » à la DGSN', 'Variable selon la préfecture', 'Déposer avant l\'expiration de la carte « étudiant »'],
@@ -7086,7 +7086,7 @@ function Article46Content() {
           { q: 'Un étranger diplômé d\'une école marocaine est-il dispensé de l\'attestation ANAPEC ?', a: 'Non. Le diplôme marocain ne fait pas partie des catégories dispensées. Une dispense peut exister pour d\'autres raisons : convention d\'établissement (Sénégal, Tunisie, Algérie), naissance au Maroc, conjoint de Marocain, jeune professionnel français.' },
           { q: 'La carte de séjour étudiant devient-elle automatiquement une carte salarié ?', a: 'Non. Il faut d\'abord obtenir le contrat de travail visé sur TAECHIR, puis demander à la DGSN une carte d\'immatriculation portant la mention « salarié », de préférence avant l\'expiration de la carte « étudiant ».' },
           { q: 'Peut-on garder le jeune diplômé en stage en attendant le visa ?', a: 'C\'est risqué. Un stage qui se prolonge après la fin du cursus ou qui correspond à un vrai poste peut être requalifié en contrat de travail, et donc en emploi d\'un étranger sans autorisation (amende de 2 000 à 5 000 DH par contrat).' },
-          { q: 'Quand lancer la procédure pour embaucher un étudiant étranger ?', a: 'Dès la décision d\'embauche, idéalement dans les dernières semaines du cursus : comptez jusqu\'à 20 jours pour l\'ANAPEC et environ 10 jours pour le visa TAECHIR, avant la demande de carte de séjour.' },
+          { q: 'Quand lancer la procédure pour embaucher un étudiant étranger ?', a: 'Dès la décision d\'embauche, idéalement dans les dernières semaines du cursus : comptez environ trois mois pour l\'ANAPEC (60 jours de prise en charge en moyenne, puis 30 jours après paiement) et environ 10 jours pour le visa TAECHIR, avant la demande de carte de séjour.' },
         ]}
       />
     </>
@@ -7117,11 +7117,11 @@ export const articles: Article[] = [
   {
     slug: 'profils-rares-listes-a1-a2-anapec-maroc',
     title: 'Profils rares au Maroc : listes A1 et A2 de l\'ANAPEC expliquées',
-    description: 'Listes A1 et A2 de l\'ANAPEC : qui est réellement éligible à la procédure allégée (48h, 1 500 Dhs) ? Critères de niveau hiérarchique, métiers concernés et vérification.',
+    description: 'Listes A1 et A2 de l\'ANAPEC : qui est réellement éligible à la procédure allégée (sans annonce, 1 500 Dhs) ? Critères de niveau hiérarchique, métiers concernés et vérification.',
     date: '29 janvier 2026',
     readTime: 5,
     category: 'ANAPEC',
-    excerpt: 'Une procédure en 48 heures au lieu de 20 jours, et 1 500 Dhs au lieu de 5 000. Mais l\'éligibilité ne tient pas à l\'intitulé du poste : la liste A1 dépend du niveau hiérarchique et de la taille de l\'entreprise, la liste A2 énumère des métiers précis.',
+    excerpt: 'Pas d\'annonce, une attestation 5 jours après paiement au lieu de 30, et 1 500 Dhs au lieu de 5 000. Mais l\'éligibilité ne tient pas à l\'intitulé du poste : la liste A1 dépend du niveau hiérarchique et de la taille de l\'entreprise, la liste A2 énumère des métiers précis.',
     Content: Article3Content,
   },
   {

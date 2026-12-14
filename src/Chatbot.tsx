@@ -24,12 +24,12 @@ const KB: { keywords: string[]; response: string }[] = [
   {
     keywords: ['cout', 'coût', 'prix', 'tarif', 'frais', 'combien', 'payer', 'dhs', 'dirham', 'montant', 'cout anapec'],
     response:
-      '💰 **Coûts de la procédure TAECHIR**\n\nLa plateforme TAECHIR et le visa Ministère sont **100 % gratuits**.\n\nSeule l\'attestation **ANAPEC** est payante :\n\n• **5 000 Dhs HT** — 1er dossier avec obligation d\'annonce\n• **1 500 Dhs HT** — Dossier supplémentaire (même métier/an, max 5)\n• **1 500 Dhs HT** — Profil rare ou renouvellement (sans annonce)\n• **0 Dhs** — Si vous êtes dispensé d\'ANAPEC\n\n👉 Utilisez le **Calculateur** sur la page d\'accueil pour une estimation précise.',
+      '💰 **Coûts de la procédure TAECHIR**\n\nLa plateforme TAECHIR et le visa Ministère sont **100 % gratuits**.\n\nSeule l\'attestation **ANAPEC** est payante :\n\n• **5 000 Dhs HT** — 1er dossier avec obligation d\'annonce\n• **1 500 Dhs HT** — Dossier supplémentaire (même métier/an, max 4)\n• **1 500 Dhs HT** — Profil rare ou renouvellement (sans annonce)\n• **0 Dhs** — Si vous êtes dispensé d\'ANAPEC\n\n👉 Utilisez le **Calculateur** sur la page d\'accueil pour une estimation précise.',
   },
   {
     keywords: ['delai', 'délai', 'duree', 'durée', 'temps', 'long', 'jours', 'semaine', 'mois', 'rapide', 'vite', 'attendre', 'combien de temps'],
     response:
-      '⏱️ **Délais de la procédure TAECHIR**\n\n**Étape 1 — Attestation ANAPEC :**\n• Profil standard : jusqu\'à **20 jours ouvrables**\n• Profil rare / renouvellement : **48 heures**\n• Dispensé : **0 jour**\n\n**Étape 2 — Visa Ministère :**\n• Maximum **10 jours** après dépôt du dossier complet\n\n**Délai global estimé : 10 à 30 jours** selon votre profil.',
+      '⏱️ **Délais de la procédure TAECHIR**\n\n**Étape 1 — Attestation ANAPEC :**\n• Prise en charge : **60 jours en moyenne** (procédure du 26 juin 2024)\n• Puis profil standard : **30 jours** après paiement de la facture\n• Profil rare / renouvellement : **5 jours** après paiement\n• Dispensé : **0 jour**\n\n**Étape 2 — Visa Ministère :**\n• Maximum **10 jours** après dépôt du dossier complet\n\n**Délai global estimé :** 10 jours si vous êtes dispensé, environ 2 à 3 mois et demi avec l\'ANAPEC.',
   },
   {
     keywords: ['document', 'papier', 'dossier', 'piece', 'pièce', 'fichier', 'liste', 'preparer', 'préparer', 'fournir', 'apporter'],
@@ -39,7 +39,7 @@ const KB: { keywords: string[]; response: string }[] = [
   {
     keywords: ['anapec', 'attestation', 'annonce', 'offre emploi', 'candidat national', 'absence candidat'],
     response:
-      '🏢 **L\'attestation ANAPEC**\n\nL\'ANAPEC certifie qu\'aucun candidat marocain n\'est disponible pour le poste visé. C\'est souvent la première étape de la procédure.\n\n**Délais :** 48h (profil rare/renouvellement) à 20 jours ouvrables (profil standard)\n**Coût :** 1 500 à 5 000 Dhs HT\n\n**Attention :** Elle n\'est pas nécessaire si vous êtes dispensé. Tapez **"dispense"** pour en savoir plus.\n\n🔗 www.anapec.org',
+      '🏢 **L\'attestation ANAPEC**\n\nL\'ANAPEC certifie qu\'aucun candidat marocain n\'est disponible pour le poste visé. C\'est souvent la première étape de la procédure.\n\n**Délais :** environ 60 jours de prise en charge, puis 5 jours (profil rare/renouvellement) ou 30 jours (profil standard) après paiement\n**Coût :** 1 500 à 5 000 Dhs HT\n\n**Attention :** Elle n\'est pas nécessaire si vous êtes dispensé. Tapez **"dispense"** pour en savoir plus.\n\n🔗 www.anapec.org',
   },
   {
     keywords: ['dispense', 'dispensé', 'exempt', 'exemption', 'sans anapec', 'pas besoin anapec', 'exception'],
@@ -49,7 +49,7 @@ const KB: { keywords: string[]; response: string }[] = [
   {
     keywords: ['renouvellement', 'renouveler', 'prolonger', 'reconduire', 'même employeur', 'meme employeur'],
     response:
-      '🔄 **Renouvellement de contrat**\n\nLa procédure est **simplifiée** pour le même employeur :\n\n📄 **Documents spécifiques :**\n• 3 exemplaires du contrat TAECHIR légalisés\n• Attestation CNSS (3 derniers mois)\n• Copie du titre de séjour (carte DGSN)\n• Attestation ANAPEC si applicable — 1 500 Dhs, 48h\n\n⏱️ **Avantage :** Délai ANAPEC réduit à **48h** (au lieu de 20 jours).',
+      '🔄 **Renouvellement de contrat**\n\nLa procédure est **simplifiée** pour le même employeur :\n\n📄 **Documents spécifiques :**\n• 3 exemplaires du contrat TAECHIR légalisés\n• Attestation CNSS (3 derniers mois)\n• Copie du titre de séjour (carte DGSN)\n• Attestation ANAPEC si applicable — 1 500 Dhs, sans annonce\n\n⏱️ **À savoir :** déposez la demande ANAPEC **au moins 2 mois avant** l\'échéance du contrat ; l\'attestation arrive 5 jours après paiement (au lieu de 30 pour un premier dossier).',
   },
   {
     keywords: ['changement employeur', 'changer employeur', 'nouvel employeur', 'nouvelle entreprise', 'demission', 'démission', 'quitter', 'resiliation', 'résiliation'],
@@ -84,7 +84,7 @@ const KB: { keywords: string[]; response: string }[] = [
   {
     keywords: ['liste a1', 'liste a2', 'profil rare', 'haut niveau', 'competence rare', 'compétence rare', 'a1', 'a2'],
     response:
-      '⭐ **Listes A1 et A2 de l\'ANAPEC**\n\n• **Liste A1** — Profils de haut niveau (managers, experts internationaux) : dispense d\'annonce\n• **Liste A2** — Compétences pointues rares : frais réduits à 1 500 Dhs, délai 48h\n\n🔄 Ces listes sont **mises à jour régulièrement** par l\'ANAPEC selon les besoins du marché marocain.\n\n👉 Contactez l\'ANAPEC pour vérifier si votre poste y figure.',
+      '⭐ **Listes A1 et A2 de l\'ANAPEC**\n\n• **Liste A1** — Profils de haut niveau (managers, experts internationaux) : dispense d\'annonce\n• **Liste A2** — Compétences pointues rares : frais réduits à 1 500 Dhs, attestation 5 jours après paiement\n\n🔄 Ces listes sont **mises à jour régulièrement** par l\'ANAPEC selon les besoins du marché marocain.\n\n👉 Contactez l\'ANAPEC pour vérifier si votre poste y figure.',
   },
   {
     keywords: ['offshoring', 'centre appel', "centre d'appel", 'call center', 'bpo', 'encadrement'],
