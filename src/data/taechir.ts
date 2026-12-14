@@ -156,7 +156,7 @@ export const PIECES_ANAPEC: { id: string; titre: string; delai: string; pieces: 
   {
     id: 'haut-niveau',
     titre: 'Postes de haut niveau (liste A1) et profils rares (liste A2)',
-    delai: 'Procédure simplifiée en 48 heures, sans publication de l\'offre',
+    delai: 'Procédure simplifiée, sans publication de l\'offre : environ 60 jours de prise en charge, puis 5 jours après paiement',
     pieces: [
       'Demande adressée à M. le Directeur Général de l\'ANAPEC',
       'Copie certifiée conforme des références professionnelles (diplômes et/ou certificats de travail)',
@@ -170,7 +170,7 @@ export const PIECES_ANAPEC: { id: string; titre: string; delai: string; pieces: 
   {
     id: 'standard',
     titre: 'Emplois standards',
-    delai: 'Publication de l\'offre, réponse sous 20 jours ouvrables',
+    delai: 'Publication de l\'offre : environ 60 jours de prise en charge, puis 30 jours après paiement',
     pieces: [
       'Demande adressée à M. le Directeur Général de l\'ANAPEC',
       'Copie certifiée conforme des références professionnelles',
@@ -183,7 +183,7 @@ export const PIECES_ANAPEC: { id: string; titre: string; delai: string; pieces: 
   {
     id: 'renouvellement',
     titre: 'Renouvellement de l\'attestation',
-    delai: 'Procédure simplifiée en 48 heures, sans publication de l\'offre',
+    delai: 'Procédure simplifiée, sans publication de l\'offre : environ 60 jours de prise en charge, puis 5 jours après paiement',
     pieces: [
       'Demande de renouvellement adressée à M. le Directeur Général de l\'ANAPEC',
       'Copie de la dernière attestation délivrée par l\'ANAPEC',

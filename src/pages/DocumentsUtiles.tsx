@@ -424,7 +424,7 @@ export function DocumentsUtiles() {
                 ))}
               </div>
               <button onClick={() => choisir('modeles')} className="mt-4 text-sm font-semibold text-indigo-600 hover:underline">
-                → Générer la lettre de demande au Directeur Général de l'ANAPEC
+                → Générer la lettre de demande à l'ANAPEC (Directeur Placement à l'International)
               </button>
             </section>
 

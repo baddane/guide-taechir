@@ -95,10 +95,10 @@ function WizardResults({
   if (!isExempt) {
     if (isRenewal || isRare) {
       anapecCost = 1500 * n;
-      anapecDays = 2;
+      anapecDays = 65; // 60 j de prise en charge (moyenne) + 5 j après paiement (procédure ANAPEC du 26/06/2024)
     } else {
       anapecCost = 5000 + (n > 1 ? (n - 1) * 1500 : 0);
-      anapecDays = 20;
+      anapecDays = 90; // 60 j de prise en charge (moyenne) + 30 j après paiement
     }
   }
   const visaDays = DELAI_REPONSE_JOURS;
@@ -255,7 +255,7 @@ function WizardResults({
               <Clock className="w-5 h-5 text-blue-400 mx-auto mb-2" />
               <p className="text-xs text-slate-500 mb-1">ANAPEC</p>
               <p className="text-2xl font-extrabold text-slate-900">{anapecDays === 0 ? '—' : anapecDays}</p>
-              <p className="text-xs font-medium text-slate-400">{anapecDays === 0 ? 'Dispensé' : 'Jours max'}</p>
+              <p className="text-xs font-medium text-slate-400">{anapecDays === 0 ? 'Dispensé' : 'Jours (moyenne)'}</p>
             </div>
             <div className="bg-emerald-50 border border-emerald-100 rounded-2xl p-4 text-center">
               <Clock className="w-5 h-5 text-emerald-500 mx-auto mb-2" />
@@ -408,7 +408,7 @@ function WizardResults({
               {[
                 !isExempt && {
                   step: '1', title: 'Déposer la demande ANAPEC',
-                  detail: `Soumettez votre dossier à l'ANAPEC. Délai : ${anapecDays === 2 ? '48 heures' : `${anapecDays} jours ouvrables`}. Frais : ${anapecCost.toLocaleString('fr-MA')} Dhs HT.`,
+                  detail: `Soumettez votre dossier à l'ANAPEC. Délai : environ ${anapecDays} jours (prise en charge de 60 jours en moyenne, puis ${anapecDays === 65 ? '5' : '30'} jours après paiement de la facture). Frais : ${anapecCost.toLocaleString('fr-MA')} Dhs HT.`,
                   color: 'bg-orange-500',
                 },
                 {

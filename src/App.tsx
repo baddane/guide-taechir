@@ -55,14 +55,14 @@ export default function App() {
     estimatedTimeAnapec = 0;
   } else if (calcRenewal) {
     estimatedCost = 1500 * calcCount;
-    estimatedTimeAnapec = 2; // 48 heures
+    estimatedTimeAnapec = 65; // procédure ANAPEC du 26/06/2024 : 60 j de prise en charge (moyenne) + 5 j après paiement
   } else if (calcProfile === 'rare') {
     estimatedCost = 1500 * calcCount;
-    estimatedTimeAnapec = 2; // 48 heures
+    estimatedTimeAnapec = 65; // procédure ANAPEC du 26/06/2024 : 60 j de prise en charge (moyenne) + 5 j après paiement
   } else {
     // Standard
     estimatedCost = 5000 + (calcCount > 1 ? (calcCount - 1) * 1500 : 0);
-    estimatedTimeAnapec = 20; // 20 jours ouvrables
+    estimatedTimeAnapec = 90; // procédure ANAPEC du 26/06/2024 : 60 j de prise en charge (moyenne) + 30 j après paiement
   }
 
   const totalTime = estimatedTimeAnapec + timeVisa;
@@ -171,7 +171,7 @@ export default function App() {
               <h3 className="text-xl font-bold mb-3">L'Attestation ANAPEC</h3>
               <p className="text-slate-600 mb-4">Prouver qu'aucun profil national équivalent n'est disponible sur le marché du travail marocain.</p>
               <ul className="space-y-2 text-sm text-slate-500">
-                <li className="flex items-center gap-2"><Clock className="w-4 h-4 text-slate-400"/> Délai : 48h à 20 jours</li>
+                <li className="flex items-center gap-2"><Clock className="w-4 h-4 text-slate-400"/> Délai : 2 à 3 mois environ</li>
                 <li className="flex items-center gap-2"><CreditCard className="w-4 h-4 text-slate-400"/> Frais : 1500 à 5000 DHs</li>
               </ul>
             </div>
@@ -376,7 +376,7 @@ export default function App() {
                       <span className="text-lg font-bold text-indigo-400">Jours max</span>
                     </div>
                     <ul className="text-sm text-slate-600 mt-3 space-y-1">
-                      <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-500"/> Traitement ANAPEC : {estimatedTimeAnapec} jours</li>
+                      <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-500"/> Traitement ANAPEC : environ {estimatedTimeAnapec} jours</li>
                       <li className="flex items-center gap-2"><CheckCircle className="w-4 h-4 text-emerald-500"/> Visa Ministère : {timeVisa} jours max</li>
                     </ul>
                   </div>
@@ -583,15 +583,15 @@ export default function App() {
             <AccordionItem title="Combien de temps prend la procédure globale ?">
               <p>Le délai dépend de votre situation :</p>
               <ul className="list-disc pl-5 mt-2 space-y-1">
-                <li><strong>Avec attestation ANAPEC (profil standard) :</strong> Jusqu'à 20 jours ouvrables pour l'ANAPEC + 10 jours maximum pour le visa du Ministère (soit environ 1 mois à 1 mois et demi).</li>
-                <li><strong>Avec dispense ou procédure simplifiée :</strong> 48 heures pour l'ANAPEC (si applicable) + 10 jours pour le visa du Ministère.</li>
+                <li><strong>Avec attestation ANAPEC (profil standard) :</strong> environ 60 jours de prise en charge en moyenne, puis 30 jours après paiement de la facture ANAPEC (procédure en vigueur depuis le 26 juin 2024), + 10 jours maximum pour le visa du Ministère : comptez environ 3 mois et demi.</li>
+                <li><strong>Procédure simplifiée (listes A1/A2, renouvellement) :</strong> environ 60 jours de prise en charge, puis 5 jours après paiement, + 10 jours pour le visa du Ministère. <strong>Catégorie dispensée :</strong> pas d'ANAPEC, seulement les 10 jours du Ministère une fois le dossier complet.</li>
               </ul>
             </AccordionItem>
             <AccordionItem title="Quel est le coût exact de la procédure ?">
               <p>L'utilisation de la plateforme TAECHIR et l'apposition du visa par le Ministère sont gratuites. Cependant, les frais de l'ANAPEC (si vous n'êtes pas dispensé) s'élèvent à :</p>
               <ul className="list-disc pl-5 mt-2 space-y-1">
                 <li><strong>5000 Dhs HT</strong> pour le premier dossier (avec obligation de diffusion d'annonce).</li>
-                <li><strong>1500 Dhs HT</strong> pour chaque dossier supplémentaire (même emploi-métier, plafonné à 5 par an).</li>
+                <li><strong>1500 Dhs HT</strong> pour chaque dossier supplémentaire (même emploi-métier, 4 au plus par an).</li>
                 <li><strong>1500 Dhs HT</strong> pour les profils rares ou renouvellements (sans obligation d'annonce).</li>
               </ul>
             </AccordionItem>
@@ -602,7 +602,7 @@ export default function App() {
               <p>En cas de refus du visa du contrat de travail, l'employeur s'engage (selon l'Article 5 du contrat type) à prendre en charge les frais de rapatriement du salarié étranger vers son pays d'origine ou son pays de résidence.</p>
             </AccordionItem>
             <AccordionItem title="Comment se passe le renouvellement du contrat ?">
-              <p>La demande de renouvellement doit être introduite sur TAECHIR. Si le salarié reste chez le même employeur et au même poste, la procédure est simplifiée (délai ANAPEC réduit à 48h, frais de 1500 Dhs HT). Le dossier physique nécessitera notamment les 3 derniers mois de déclarations CNSS et la copie de la carte de séjour.</p>
+              <p>La demande de renouvellement doit être introduite sur TAECHIR. Si le salarié reste chez le même employeur et au même poste, la procédure ANAPEC est simplifiée (pas d'annonce, attestation 5 jours après paiement, frais de 1500 Dhs HT ; demande à déposer au moins 2 mois avant l'échéance du contrat). Le dossier physique nécessitera notamment les 3 derniers mois de déclarations CNSS et la copie de la carte de séjour.</p>
             </AccordionItem>
             <AccordionItem title="Un salarié étranger peut-il changer d'employeur au Maroc ?">
               <p>Oui, mais il s'agit d'une nouvelle procédure de demande de visa ("Changement d'employeur"). Le nouvel employeur devra fournir une lettre de résiliation de l'ex-employeur, une lettre de démission légalisée, ou une décision judiciaire en cas de litige, en plus des documents habituels.</p>

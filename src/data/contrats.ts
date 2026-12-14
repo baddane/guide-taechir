@@ -429,7 +429,7 @@ export const MODELES: Modele[] = [
   {
     id: 'demande-anapec',
     titre: 'Demande d\'attestation d\'activité ANAPEC',
-    description: 'Lettre au Directeur Général de l\'ANAPEC, première pièce du dossier (cas « Normal »).',
+    description: 'Lettre au Directeur Placement à l\'International de l\'ANAPEC, première pièce du dossier (cas « Normal »).',
     source: 'Brochure officielle : pièces à fournir pour l\'attestation ANAPEC',
     champs: [
       { id: 'employeur', label: 'Raison sociale' },
@@ -446,19 +446,19 @@ export const MODELES: Modele[] = [
       const renouv = /renouv/i.test(f.nature || '');
       return {
         titre: renouv ? 'Demande de renouvellement d\'attestation d\'activité' : 'Demande d\'attestation d\'activité',
-        sousTitre: `${enTeteEmployeur(f)}\n\nÀ Monsieur le Directeur Général de l'ANAPEC`,
+        sousTitre: `${enTeteEmployeur(f)}\n\nÀ Monsieur le Directeur Placement à l'International — ANAPEC`,
         blocs: [
           {
             paragraphes: [
               `Objet : ${renouv ? 'renouvellement de l\'attestation d\'activité' : 'demande d\'attestation d\'activité'} — recrutement de ${v(f.salarie)} (${v(f.nationalite, 12)}) au poste de ${v(f.poste)}.`,
-              'Monsieur le Directeur Général,',
+              'Monsieur le Directeur,',
               renouv
                 ? `Nous avons l'honneur de solliciter le renouvellement de l'attestation d'activité délivrée pour ${v(f.salarie)}, qui occupe au sein de notre société le poste de ${v(f.poste)}, en vue de la demande de visa de son contrat de travail auprès du Ministère chargé du travail.`
                 : `Nous avons l'honneur de solliciter la délivrance d'une attestation d'activité en vue du recrutement de ${v(f.salarie)}, de nationalité ${v(f.nationalite, 12)}, au poste de ${v(f.poste)}, préalable à la demande de visa de son contrat de travail sur la plateforme TAECHIR.`,
               renouv
                 ? 'Vous trouverez ci-joint la copie de la dernière attestation délivrée par l\'ANAPEC et la copie du dernier contrat de travail d\'étranger visé.'
                 : 'Vous trouverez ci-joint : la copie certifiée conforme des références professionnelles (diplômes et/ou certificats de travail), le CV du candidat, la fiche d\'identification de l\'employeur, la fiche descriptive du poste et, pour un emploi standard, le modèle d\'annonce ANAPEC.',
-              'Nous vous prions d\'agréer, Monsieur le Directeur Général, l\'expression de notre haute considération.',
+              'Nous vous prions d\'agréer, Monsieur le Directeur, l\'expression de notre haute considération.',
               `Fait à ${v(f.ville, 14)}, le ${v(dateFr(f.date), 14)}.`,
             ],
           },
