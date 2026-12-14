@@ -6,7 +6,7 @@ export const GUIDE = {
   id: 'guide-taechir',
   nom: 'Guide pratique TAECHIR 2026',
   titre: 'Recruter un salarié étranger au Maroc avec TAECHIR',
-  edition: 'novembre 2026',
+  edition: 'décembre 2026',
   pages: 20,
   /* Montant en centimes de la devise (MAD : 150 DH = 15000). */
   prixCentimes: 15000,
@@ -20,7 +20,7 @@ export const GUIDE = {
 export const GUIDE_CONTENU: { titre: string; detail: string }[] = [
   { titre: 'Le cadre en une page', detail: 'Les trois autorisations à ne pas confondre, les articles 516 à 521 du Code du travail et les sanctions.' },
   { titre: 'Choisir la bonne catégorie', detail: 'Un arbre de décision et les 17 catégories dispensées de l\'ANAPEC, chacune avec son justificatif.' },
-  { titre: 'L\'attestation ANAPEC', detail: 'Voie standard ou simplifiée en 48 h, frais, pièces par cas.' },
+  { titre: 'L\'attestation ANAPEC', detail: 'Procédure en vigueur depuis juin 2024 : avec annonce ou simplifiée, délais réels, frais, pièces et adresse de dépôt.' },
   { titre: 'TAECHIR écran par écran', detail: 'Compte employeur, six écrans de saisie, mandataire, contrat au modèle officiel, délai de 10 jours.' },
   { titre: 'Les trois listes de pièces', detail: 'Première demande, renouvellement, changement d\'employeur, à cocher.' },
   { titre: 'Apostille, légalisation, traduction', detail: 'Quel mécanisme selon le pays d\'émission, dans quel ordre, et l\'astuce qui fait gagner des semaines.' },
