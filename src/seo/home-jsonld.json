@@ -3,29 +3,29 @@
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://guide-taechir.org/#organization",
+      "@id": "https://www.guide-taechir.org/#organization",
       "name": "Guide-Taechir.org",
-      "url": "https://guide-taechir.org/",
-      "logo": "https://guide-taechir.org/favicon.svg"
+      "url": "https://www.guide-taechir.org/",
+      "logo": "https://www.guide-taechir.org/favicon.svg"
     },
     {
       "@type": "WebSite",
-      "@id": "https://guide-taechir.org/#website",
-      "url": "https://guide-taechir.org/",
+      "@id": "https://www.guide-taechir.org/#website",
+      "url": "https://www.guide-taechir.org/",
       "name": "Guide-Taechir.org",
       "description": "Guide complet du programme Taechir pour le recrutement de salariés étrangers au Maroc",
       "inLanguage": "fr-MA",
       "publisher": {
-        "@id": "https://guide-taechir.org/#organization"
+        "@id": "https://www.guide-taechir.org/#organization"
       }
     },
     {
       "@type": "WebPage",
-      "@id": "https://guide-taechir.org/#webpage",
-      "url": "https://guide-taechir.org/",
+      "@id": "https://www.guide-taechir.org/#webpage",
+      "url": "https://www.guide-taechir.org/",
       "name": "Programme Taechir Maroc – Guide Complet Recrutement Salarié Étranger",
       "isPartOf": {
-        "@id": "https://guide-taechir.org/#website"
+        "@id": "https://www.guide-taechir.org/#website"
       },
       "description": "Guide complet du programme Taechir : procédure, délais, frais ANAPEC, documents requis pour recruter un salarié étranger au Maroc."
     },

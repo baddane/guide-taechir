@@ -7,7 +7,9 @@
 
 import homeJsonLd from './home-jsonld.json';
 
-export const SITE_URL = 'https://guide-taechir.org';
+/* www : le domaine nu redirige en 308 vers www (réglage Vercel). Déclarer
+   l'URL qui redirige comme canonique envoyait à Google un signal contradictoire. */
+export const SITE_URL = 'https://www.guide-taechir.org';
 export const SITE_NAME = 'Guide-Taechir.org';
 export const OG_IMAGE = `${SITE_URL}/og-image.png`;
 
@@ -99,7 +101,7 @@ export const FAQ_GUIDE: [string, string][] = [
   ],
   [
     'Les informations sont-elles à jour ?',
-    'Le guide est daté (édition de novembre 2026) et chaque règle renvoie à sa source officielle : Code du travail (art. 516 à 521), arrêté n° 1356-19, décision 1/Taechir/2019, guide du Ministère, loi n° 02-03, Convention Apostille. Votre lien de téléchargement vous donne toujours la dernière édition.',
+    'Le guide est daté (édition de décembre 2026) et chaque règle renvoie à sa source officielle : Code du travail (art. 516 à 521), arrêté n° 1356-19, décision 1/Taechir/2019, guide du Ministère, loi n° 02-03, Convention Apostille. Votre lien de téléchargement vous donne toujours la dernière édition.',
   ],
   [
     'Comment se passe le paiement ?',
@@ -115,7 +117,7 @@ export const FAQ_GUIDE: [string, string][] = [
   ],
 ];
 
-const GUIDE_DESC = 'Guide pratique TAECHIR 2026 en PDF (20 pages) : catégories et dispenses ANAPEC, plateforme écran par écran, pièces du dossier, apostille, visas, cas pratiques, checklists et modèles de lettres pour recruter un salarié étranger au Maroc.';
+const GUIDE_DESC = 'Guide TAECHIR 2026 en PDF (20 pages, 150 DH, édition de décembre) : attestation ANAPEC, plateforme écran par écran, pièces du dossier, apostille, visas, cas pratiques et modèles de lettres pour recruter un salarié étranger au Maroc.';
 
 const DOCS_DESC = 'Générateur gratuit de contrat de travail CDI et CDD conforme au Code du travail marocain, avec les clauses du contrat d\'étranger (TAECHIR), plus des modèles d\'attestation et de certificat de travail et de lettre ANAPEC.';
 
@@ -125,7 +127,7 @@ export const STATIC_PAGES: PageMeta[] = [
     title: 'Programme Taechir Maroc – Guide Complet Recrutement Salarié Étranger',
     description: 'Guide complet du programme Taechir : procédure pas à pas, délais, frais ANAPEC, documents requis et simulateur pour recruter un salarié étranger au Maroc. Attestation ANAPEC, visa travail, renouvellement et changement d\'employeur expliqués.',
     jsonLd: homeJsonLd as JsonLd,
-    lastmod: '2026-11-01',
+    lastmod: '2026-12-15',
     changefreq: 'weekly',
     priority: 1.0,
     h1: 'Comment embaucher un étranger au Maroc ?',
@@ -134,7 +136,7 @@ export const STATIC_PAGES: PageMeta[] = [
     path: '/documents-utiles',
     title: 'Modèle de contrat de travail CDI / CDD Maroc – Générateur gratuit',
     description: DOCS_DESC,
-    lastmod: '2026-11-01',
+    lastmod: '2026-12-15',
     changefreq: 'monthly',
     priority: 0.9,
     h1: 'Modèles de contrat de travail CDI et CDD (Maroc) et documents RH',
@@ -157,20 +159,48 @@ export const STATIC_PAGES: PageMeta[] = [
   },
   {
     path: '/guide-complet',
-    title: 'Guide pratique TAECHIR 2026 (PDF) — Recruter un salarié étranger au Maroc',
+    title: 'Guide TAECHIR 2026 (PDF, 150 DH) — Procédure complète pour recruter un étranger au Maroc',
     description: GUIDE_DESC,
-    lastmod: '2026-11-10',
+    lastmod: '2026-12-15',
     changefreq: 'monthly',
     priority: 0.9,
     h1: 'Le guide pratique TAECHIR complet',
     jsonLd: webPage('/guide-complet', 'Guide pratique TAECHIR 2026 (PDF)', GUIDE_DESC, [
       {
         '@type': 'Product',
+        '@id': `${SITE_URL}/guide-complet#produit`,
         name: 'Guide pratique TAECHIR 2026',
         description: GUIDE_DESC,
-        image: `${SITE_URL}/guide/apercu-1.webp`,
+        sku: 'guide-taechir-2026',
+        category: 'Guide pratique numérique (PDF)',
+        image: [`${SITE_URL}/guide/couverture.png`, `${SITE_URL}/guide/apercu-1.webp`],
         brand: { '@type': 'Brand', name: SITE_NAME },
-        offers: { '@type': 'Offer', price: '150', priceCurrency: 'MAD', availability: 'https://schema.org/InStock', url: `${SITE_URL}/guide-complet` },
+        offers: {
+          '@type': 'Offer',
+          url: `${SITE_URL}/guide-complet`,
+          price: '150',
+          priceCurrency: 'MAD',
+          availability: 'https://schema.org/InStock',
+          itemCondition: 'https://schema.org/NewCondition',
+          seller: { '@type': 'Organization', name: SITE_NAME, url: `${SITE_URL}/` },
+          /* Contenu numérique livré dès le paiement : pas de frais ni de délai
+             de livraison, pas de rétractation (CGV, article 6). */
+          shippingDetails: {
+            '@type': 'OfferShippingDetails',
+            shippingRate: { '@type': 'MonetaryAmount', value: '0', currency: 'MAD' },
+            shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'MA' },
+            deliveryTime: {
+              '@type': 'ShippingDeliveryTime',
+              handlingTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 0, unitCode: 'DAY' },
+              transitTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 0, unitCode: 'DAY' },
+            },
+          },
+          hasMerchantReturnPolicy: {
+            '@type': 'MerchantReturnPolicy',
+            applicableCountry: 'MA',
+            returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
+          },
+        },
       },
       breadcrumb([['Accueil', '/'], ['Guide complet', '/guide-complet']]),
       faq(FAQ_GUIDE),
