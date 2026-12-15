@@ -7093,6 +7093,177 @@ function Article46Content() {
   );
 }
 
+/* ─── Article 47 ────────────────────────────────────────────────────────── */
+
+function Article47Content() {
+  return (
+    <>
+      <Lead>
+        Un candidat vous présente une carte de réfugié, ou un titre de séjour portant la mention
+        « régularisation exceptionnelle » : faut-il publier une offre à l'ANAPEC, attendre trois mois
+        et payer l'attestation ? Non. Les réfugiés, les apatrides et les migrants régularisés font
+        partie des catégories dispensées de l'attestation d'activité. Mais la dispense ne supprime pas
+        le contrat visé, et elle repose sur une pièce précise que beaucoup de candidats n'ont pas
+        encore. Voici comment embaucher dans les règles.
+      </Lead>
+
+      <H2>Ce que prévoit la procédure officielle</H2>
+      <P>
+        L'article 516 du Code du travail soumet l'emploi de tout salarié étranger à une autorisation
+        du ministère chargé du travail, matérialisée par un visa apposé sur le contrat. Le statut de
+        réfugié ou de régularisé ne fait pas exception : sans visa, le contrat ne produit pas ses
+        effets et l'employeur encourt l'amende de l'article 521 (2 000 à 5 000 DH).
+      </P>
+      <P>
+        En revanche, la « Procédure d'emploi des salariés étrangers au Maroc » publiée par le
+        ministère dispense de l'attestation ANAPEC, sur justificatifs, plusieurs catégories dont
+        <strong> les réfugiés et les apatrides</strong> et <strong>les salariés migrants ayant
+        bénéficié d'opérations de régularisation exceptionnelle</strong>. Dans TAECHIR, ces deux
+        situations correspondent à des cadres propres : « Réfugiés &amp; Apatrides » et
+        « Régularisation exceptionnelle ». Le principe général des dispenses est expliqué dans{' '}
+        <Link to="/blog/dispense-anapec-categories-exemptees-maroc" className="text-indigo-600 hover:underline">notre article sur les catégories exemptées</Link>.
+      </P>
+      <Table
+        rows={[
+          ['Situation du candidat', 'Cadre TAECHIR', 'Pièce justifiant la dispense'],
+          ['Réfugié reconnu par le Maroc', 'Réfugiés & Apatrides', 'Carte portant la mention « réfugié » délivrée par le ministère des Affaires étrangères (Bureau des réfugiés et apatrides)'],
+          ['Apatride reconnu', 'Réfugiés & Apatrides', 'Carte portant la mention « apatride » délivrée par le même ministère'],
+          ['Migrant régularisé (campagnes 2014 et 2016-2017)', 'Régularisation exceptionnelle', 'Titre de séjour DGSN portant la mention « travail » ou « régularisation exceptionnelle »'],
+          ['Demandeur d\'asile ou réfugié avec seulement un document du HCR', 'À vérifier : en principe cadre « Normal »', 'La dispense repose sur la carte marocaine, pas sur le document HCR'],
+        ]}
+      />
+
+      <H2>Réfugiés : la carte marocaine fait toute la différence</H2>
+      <P>
+        Au Maroc, la reconnaissance du statut se fait en deux temps. Le HCR enregistre la demande
+        d'asile et peut reconnaître la qualité de réfugié ; le Bureau des réfugiés et apatrides
+        (BRA), rattaché au ministère des Affaires étrangères, délivre ensuite une carte de réfugié
+        marocaine, qui permet d'obtenir une carte de séjour auprès de la DGSN.
+      </P>
+      <P>
+        C'est cette carte du BRA qui ouvre la dispense. Or tous les réfugiés reconnus par le HCR ne
+        l'ont pas : des travaux de recherche publiés en 2026 rappellent que la majorité d'entre eux
+        n'en disposent toujours pas, ce qui reste l'obstacle principal à leur embauche déclarée. Avant
+        de choisir le cadre « Réfugiés &amp; Apatrides », demandez donc une copie de la carte
+        marocaine et du titre de séjour en cours de validité.
+      </P>
+      <Warning>
+        Une attestation du HCR ou un récépissé de demande d'asile ne suffit pas, à lui seul, à fonder
+        la dispense dans TAECHIR. Si le candidat n'a que ce document, la dispense n'est pas acquise :
+        renseignez-vous auprès du guichet TAECHIR avant de déposer, et faites-vous confirmer quel
+        cadre appliquer plutôt que de choisir une catégorie sans pièce qui la fonde.
+      </Warning>
+
+      <H2>Migrants régularisés : vérifier la mention et la validité du titre</H2>
+      <P>
+        Le Maroc a mené deux opérations de régularisation exceptionnelle, en 2014 puis fin
+        2016-2017, dans le cadre de la Stratégie nationale d'immigration et d'asile. Plus de
+        23 000 demandes ont été acceptées lors de la première campagne, et plus de 27 000 ont été
+        déposées lors de la seconde. Les personnes concernées ont reçu une carte de séjour,
+        renouvelable, souvent de courte durée.
+      </P>
+      <P>
+        Pour l'employeur, deux contrôles suffisent : la mention portée sur le titre (« travail » ou
+        « régularisation exceptionnelle ») et sa date de validité. Un titre expiré n'est pas une
+        pièce recevable ; le salarié doit d'abord obtenir son renouvellement auprès de la DGSN. Un
+        contrat de travail visé facilite d'ailleurs ce renouvellement, ce qui crée un cercle
+        vertueux : l'emploi déclaré stabilise le séjour.
+      </P>
+
+      <ChecklistBox />
+
+      <H2>Les étapes de l'embauche, dans l'ordre</H2>
+      <Table
+        rows={[
+          ['Étape', 'Ce qu\'il faut faire', 'Délai indicatif'],
+          ['1. Vérifier les pièces', 'Carte BRA ou titre « régularisation », titre de séjour valide, passeport ou document d\'identité', 'Avant la promesse d\'embauche'],
+          ['2. Créer la demande TAECHIR', 'Choisir le cadre dispensé, saisir le contrat au modèle officiel, joindre la pièce justificative', 'Quelques jours'],
+          ['3. Signer et déposer', 'Signatures légalisées, dépôt du dossier complet', '—'],
+          ['4. Obtenir le visa', 'Le contrat prend effet à la date du visa (art. 516)', '10 jours maximum après dépôt complet'],
+          ['5. Déclarer à la CNSS', 'Immatriculation et déclaration dès le premier salaire, AMO comprise', 'Dès la prise de poste'],
+        ]}
+      />
+      <P>
+        Sans l'étape ANAPEC, qui demande environ 60 jours de prise en charge puis 30 jours après
+        paiement dans la procédure du 26 juin 2024 (voir{' '}
+        <Link to="/blog/attestation-anapec-frais-delais-procedure" className="text-indigo-600 hover:underline">notre article sur l'attestation ANAPEC</Link>),
+        un recrutement peut aboutir en deux à trois semaines, et sans les 5 000 DH HT de frais
+        d'attestation. C'est l'un des parcours les plus rapides du dispositif.
+      </P>
+      <Tip>
+        Le HCR et son partenaire AMAPPE accompagnent les réfugiés reconnus dans leur recherche
+        d'emploi et peuvent aussi aider l'employeur à formaliser le contrat. Si votre candidat est
+        suivi, n'hésitez pas à les solliciter pour réunir les pièces.
+      </Tip>
+
+      <H2>Après le visa : un salarié comme les autres</H2>
+      <P>
+        Une fois le contrat visé, le réfugié ou le régularisé a exactement les mêmes droits et
+        obligations que n'importe quel salarié : SMIG ou salaire conventionnel, bulletin de paie,
+        affiliation et déclaration CNSS (voir{' '}
+        <Link to="/blog/cnss-salarie-etranger-maroc-declaration" className="text-indigo-600 hover:underline">notre guide de la déclaration CNSS</Link>),
+        congés payés, impôt sur le revenu. Toute modification du contrat doit à son tour être visée,
+        et le contrat doit être renouvelé à son échéance, avec le même cadre dispensé tant que la
+        pièce justificative reste valide.
+      </P>
+      <Info>
+        Le modèle officiel de contrat contient la clause de l'article 518 par laquelle l'employeur
+        s'engage à prendre en charge le retour du salarié en cas de refus du visa. Pour un réfugié,
+        le retour vers le pays d'origine n'a pas de sens ; le texte vise aussi le pays où il
+        résidait. La clause reste dans le modèle : ne la supprimez pas, mais faites-vous conseiller
+        si sa portée vous pose question.
+      </Info>
+
+      <H2>Les erreurs à éviter</H2>
+      <ul className="list-disc pl-6 mb-6 text-slate-700 space-y-2">
+        <li><strong>Confondre dispense ANAPEC et dispense de visa</strong> : le contrat visé reste obligatoire, comme le rappelle{' '}
+          <Link to="/blog/salarie-etranger-sans-contrat-vise-maroc-sanctions-regularisation" className="text-indigo-600 hover:underline">notre article sur le salarié sans contrat visé</Link>.
+        </li>
+        <li><strong>Faire commencer le travail avant le visa</strong>, en pensant que le statut de réfugié vaut autorisation de travail.</li>
+        <li><strong>Accepter un document du HCR seul</strong> comme justificatif de dispense sans vérification préalable.</li>
+        <li><strong>Déposer avec un titre de séjour expiré</strong> : le renouvellement auprès de la DGSN passe d'abord (voir{' '}
+          <Link to="/blog/carte-sejour-etranger-maroc-dgsn" className="text-indigo-600 hover:underline">notre guide de la carte de séjour</Link>).
+        </li>
+        <li><strong>Ne pas déclarer le salarié à la CNSS</strong>, ce qui le prive de couverture et fragilise le renouvellement de son séjour.</li>
+      </ul>
+
+      <Info>
+        Cet article est informatif et ne remplace pas un conseil juridique. Les pratiques des
+        guichets TAECHIR et des services de la DGSN peuvent varier. Sources : Code du travail (loi
+        n° 65-99), art. 516 à 521 ; ministère du Travail, « Procédure d'emploi des salariés étrangers
+        au Maroc » (juillet 2019) et « Guide pour recruter un salarié étranger au Maroc » (janvier
+        2020) ; OIM Maroc, guide juridique « Pour recruter un salarié étranger au Maroc » ; HCR
+        Maroc, rubrique « Emploi et formation professionnelle » ; article de recherche publié sur OpenEdition Journals,
+        « L'ambivalence de la politique d'immigration marocaine au travers de l'accès à
+        l'emploi des étrangers » (2026).
+      </Info>
+
+      <Divider />
+
+      <LeadBox
+        title="Vous voulez embaucher un réfugié ou un migrant régularisé ?"
+        cta="Être mis en relation avec un cabinet"
+      >
+        <p>
+          Un cabinet partenaire vérifie les pièces de votre candidat, choisit le bon cadre TAECHIR et
+          prépare le contrat au modèle officiel pour un visa sans aller-retour. La mise en relation est
+          gratuite et sans engagement.
+        </p>
+      </LeadBox>
+
+      <FAQ
+        items={[
+          { q: 'Un réfugié a-t-il besoin d\'une attestation ANAPEC pour travailler au Maroc ?', a: 'Non, s\'il dispose de la carte portant la mention « réfugié » délivrée par le ministère des Affaires étrangères (Bureau des réfugiés et apatrides). L\'employeur choisit alors le cadre « Réfugiés & Apatrides » dans TAECHIR et joint cette carte.' },
+          { q: 'Le contrat d\'un réfugié doit-il être visé par le ministère du Travail ?', a: 'Oui. La dispense ne porte que sur l\'attestation ANAPEC. Le contrat au modèle officiel doit être visé via TAECHIR, et il ne prend effet qu\'à la date du visa (article 516 du Code du travail).' },
+          { q: 'Un document du HCR suffit-il pour la dispense ?', a: 'En principe non : la procédure officielle exige la carte marocaine délivrée par le ministère des Affaires étrangères. Avec un simple document HCR ou un récépissé de demande d\'asile, vérifiez auprès du guichet TAECHIR le cadre applicable avant de déposer.' },
+          { q: 'Quelle pièce fournir pour un migrant régularisé ?', a: 'Le titre de séjour délivré par la DGSN portant la mention « travail » ou « régularisation exceptionnelle », en cours de validité. Le cadre TAECHIR à choisir est « Régularisation exceptionnelle ».' },
+          { q: 'Combien de temps prend l\'embauche d\'un réfugié ou d\'un régularisé ?', a: 'Sans l\'étape ANAPEC, comptez le temps de constituer le dossier puis 10 jours maximum pour le visa après dépôt complet, soit en général deux à trois semaines, et sans les frais d\'attestation.' },
+        ]}
+      />
+    </>
+  );
+}
+
 export const articles: Article[] = [
   {
     slug: 'guide-recruter-salarie-etranger-maroc-2026',
@@ -7553,6 +7724,16 @@ export const articles: Article[] = [
     category: 'Procédure',
     excerpt: 'Votre stagiaire étranger vient d\'obtenir son diplôme et vous voulez l\'embaucher ? Carte étudiant, attestation ANAPEC, dispenses, contrat visé et carte « salarié » : le bon ordre pour éviter toute période irrégulière.',
     Content: Article46Content,
+  },
+  {
+    slug: 'embaucher-refugie-migrant-regularise-maroc-dispense-anapec',
+    title: 'Embaucher un réfugié ou un migrant régularisé au Maroc : dispense ANAPEC et contrat visé',
+    description: 'Réfugiés, apatrides et migrants régularisés sont dispensés de l\'attestation ANAPEC, mais pas du visa TAECHIR. Cadre à choisir, pièces exigées (carte BRA, titre « régularisation exceptionnelle »), délais et pièges.',
+    date: '15 décembre 2026',
+    readTime: 6,
+    category: 'Procédure',
+    excerpt: 'Carte de réfugié ou titre « régularisation exceptionnelle » : pas d\'offre ANAPEC à publier, mais un contrat visé obligatoire. Quelle pièce fonde la dispense, pourquoi un document du HCR ne suffit pas et les étapes dans l\'ordre.',
+    Content: Article47Content,
   },
 ];
 
