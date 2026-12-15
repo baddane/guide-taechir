@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { Globe, ArrowLeft, Download, CheckCircle2, AlertTriangle, AtSign, User, FileText, ListChecks } from 'lucide-react';
 import { useEffect, useState, FormEvent } from 'react';
 import { Footer } from '../components/Footer';
+import { GuideCta } from '../components/GuideCta';
 import { supabase } from '../lib/supabase';
 import { useSeo } from '../seo/useSeo';
 import { staticPage } from '../seo/meta';
@@ -265,6 +266,10 @@ export function Checklist() {
               )}
             </div>
           </div>
+        </div>
+
+        <div className="mt-12">
+          <GuideCta page="checklist" />
         </div>
       </main>
 

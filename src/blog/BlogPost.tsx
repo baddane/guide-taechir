@@ -8,6 +8,7 @@ import { Footer } from '../components/Footer';
 import { LeadCapture } from '../components/LeadCapture';
 import { NewsletterForm } from '../components/NewsletterForm';
 import { GuideCta } from '../components/GuideCta';
+import { GuideBandeau } from '../components/GuideBandeau';
 
 const categoryColors: Record<string, string> = {
   'Guide':      'bg-indigo-50 text-indigo-700',
@@ -110,6 +111,9 @@ export function BlogPost() {
 
       {/* Article body */}
       <main className="max-w-3xl mx-auto px-4 sm:px-6 py-14">
+        <div className="mb-10">
+          <GuideBandeau page={`blog/${article.slug}`} />
+        </div>
         <article className="prose-custom">
           <article.Content />
         </article>

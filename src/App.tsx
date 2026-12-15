@@ -90,6 +90,7 @@ export default function App() {
             <a href="#faq" className="hover:text-indigo-600 transition-colors">FAQ</a>
             <Link to="/documents-utiles" className="hover:text-indigo-600 transition-colors font-semibold">Documents utiles</Link>
             <Link to="/blog" className="hover:text-indigo-600 transition-colors font-semibold">Blog</Link>
+            <Link to="/guide-complet?from=menu" className="text-amber-700 hover:text-amber-600 transition-colors font-semibold">Guide PDF</Link>
             <Link to="/contact" className="hover:text-indigo-600 transition-colors font-semibold">Contact</Link>
           </div>
           {/* Mobile hamburger */}
@@ -118,6 +119,7 @@ export default function App() {
             <a href="#faq" onClick={() => setMobileMenuOpen(false)} className="block px-3 py-2.5 rounded-lg text-slate-700 hover:bg-slate-50 transition-colors text-sm">FAQ</a>
             <Link to="/documents-utiles" onClick={() => setMobileMenuOpen(false)} className="block px-3 py-2.5 rounded-lg text-slate-700 font-semibold hover:bg-slate-50 transition-colors text-sm">Documents utiles (contrats)</Link>
             <Link to="/blog" onClick={() => setMobileMenuOpen(false)} className="block px-3 py-2.5 rounded-lg text-slate-700 font-semibold hover:bg-slate-50 transition-colors text-sm">Blog</Link>
+            <Link to="/guide-complet?from=menu" onClick={() => setMobileMenuOpen(false)} className="block px-3 py-2.5 rounded-lg text-amber-700 font-semibold hover:bg-slate-50 transition-colors text-sm">Guide pratique complet (PDF, 150 DH)</Link>
             <div className="border-t border-slate-100 mt-2 pt-2">
               <Link to="/a-propos" onClick={() => setMobileMenuOpen(false)} className="block px-3 py-2.5 rounded-lg text-slate-500 hover:bg-slate-50 transition-colors text-sm">À propos</Link>
               <Link to="/contact" onClick={() => setMobileMenuOpen(false)} className="block px-3 py-2.5 rounded-lg text-slate-500 hover:bg-slate-50 transition-colors text-sm">Contact</Link>
@@ -152,6 +154,24 @@ export default function App() {
               <Calculator className="w-5 h-5" />
               Estimer les coûts
             </a>
+            <Link to="/guide-complet?from=accueil%23hero" className="px-8 py-3.5 rounded-xl bg-amber-400 text-indigo-950 font-bold shadow-sm hover:bg-amber-300 hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2">
+              <BookOpen className="w-5 h-5" />
+              Guide complet PDF · 150 DH
+            </Link>
+          </div>
+
+          {/* La plupart des visiteurs Google tapent « taechir », « taechir login » ou
+              « taechir.ma » : ils cherchent la plateforme officielle. On les y
+              renvoie d'abord, puis on propose le guide à ceux qui montent un dossier. */}
+          <div className="mt-10 max-w-3xl mx-auto grid sm:grid-cols-2 gap-3 text-left text-sm">
+            <a href="https://taechir.travail.gov.ma" target="_blank" rel="noopener noreferrer" className="rounded-xl border border-slate-200 bg-white p-4 hover:bg-slate-50 transition-colors">
+              <span className="block font-semibold text-slate-900">Vous cherchez la plateforme officielle ?</span>
+              <span className="block text-slate-600 mt-1">taechir.travail.gov.ma, accessible du lundi au vendredi de 9 h à 16 h. Guide-Taechir.org est un site indépendant.</span>
+            </a>
+            <Link to="/guide-complet?from=accueil%23plateforme" className="rounded-xl border border-indigo-200 bg-indigo-50 p-4 hover:bg-indigo-100 transition-colors">
+              <span className="block font-semibold text-slate-900">Vous montez un dossier ?</span>
+              <span className="block text-slate-600 mt-1">Le guide pratique TAECHIR 2026 déroule toute la procédure, pièces et modèles de lettres compris (PDF, 150 DH).</span>
+            </Link>
           </div>
         </div>
       </header>

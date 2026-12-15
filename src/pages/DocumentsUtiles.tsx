@@ -5,6 +5,8 @@ import {
   CheckCircle2, ListChecks, BookOpen, ShieldAlert, RotateCcw, ExternalLink, Scale,
 } from 'lucide-react';
 import { Footer } from '../components/Footer';
+import { GuideCta } from '../components/GuideCta';
+import { GuideBandeau } from '../components/GuideBandeau';
 import {
   CONTRAT_VIDE, ContratInput, CATEGORIES, MOTIFS_CDD, MODELES, essaiMax, verifierContrat,
   genererContrat, docEnTexte, docEnWord, DocGenere, DUREE_HEBDO_MAX,
@@ -366,6 +368,9 @@ export function DocumentsUtiles() {
       </header>
 
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <div className="mb-6">
+          <GuideBandeau page="documents-utiles" />
+        </div>
         {/* Avertissement juridique */}
         <div className="flex gap-3 rounded-2xl border border-red-200 bg-red-50 p-5 mb-8 print:hidden">
           <ShieldAlert className="w-6 h-6 text-red-600 shrink-0" />
@@ -509,6 +514,10 @@ export function DocumentsUtiles() {
           <Link to="/contact" className="shrink-0 inline-flex items-center justify-center px-6 py-3 rounded-xl bg-indigo-500 hover:bg-indigo-400 font-semibold">
             Être accompagné
           </Link>
+        </div>
+
+        <div className="mt-10 print:hidden">
+          <GuideCta page="documents-utiles" />
         </div>
       </main>
 
